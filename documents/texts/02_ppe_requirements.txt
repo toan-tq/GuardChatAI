@@ -1,0 +1,228 @@
+SAFECON CONSTRUCTION COMPANY
+PERSONAL PROTECTIVE EQUIPMENT (PPE) REQUIREMENTS
+Document No: PPE-001
+Revision: 4.1
+Effective Date: January 1, 2025
+
+================================================================================
+1. GENERAL PPE REQUIREMENTS
+================================================================================
+
+All personnel entering any SafeCon construction site MUST wear the following minimum PPE at all times:
+
+MANDATORY PPE FOR ALL SITE AREAS:
+- Hard hat (ANSI Z89.1 Type I or Type II)
+- Safety glasses (ANSI Z87.1 rated)
+- High-visibility vest (Class 2 minimum)
+- Steel-toed boots (ASTM F2413 rated)
+
+================================================================================
+2. HARD HAT REQUIREMENTS
+================================================================================
+
+2.1 Standards and Specifications
+
+All hard hats must meet ANSI Z89.1-2014 standards:
+- Type I: Top impact protection
+- Type II: Top and lateral impact protection (required for steel work)
+
+Class E (Electrical): Required for electrical work, rated to 20,000 volts
+Class G (General): Standard protection for most construction activities
+Class C (Conductive): NOT permitted on SafeCon sites
+
+2.2 Hard Hat Colors by Role
+
+White      - Site managers, engineers, supervisors
+Yellow     - General laborers, visitors
+Blue       - Electricians, technical specialists
+Green      - Safety personnel, first aid trained
+Orange     - Crane operators, signal persons
+Red        - Fire watch personnel
+Brown      - Welders, hot work personnel
+
+2.3 Hard Hat Inspection
+
+Hard hats must be inspected daily before use:
+- Check shell for cracks, dents, or damage
+- Check suspension for wear or damage
+- Replace if dropped from height > 2 meters
+- Replace every 5 years regardless of condition
+- Replace immediately if struck by falling object
+
+2.4 Hard Hat Usage Rules
+
+- Must be worn with brim forward (unless using face shield)
+- No modifications, stickers, or paint allowed
+- Must fit snugly with suspension adjusted properly
+- Do not store in direct sunlight or extreme heat
+- Winter liners may be worn but must not affect fit
+
+================================================================================
+3. EYE AND FACE PROTECTION
+================================================================================
+
+3.1 Safety Glasses
+
+Required: ANSI Z87.1 rated safety glasses with side shields
+- Clear lenses for indoor/low light
+- Tinted lenses for outdoor/bright conditions
+- Anti-fog coating recommended
+
+3.2 Goggles
+
+Required for:
+- Grinding operations
+- Chemical handling
+- Dusty environments
+- Concrete cutting
+
+3.3 Face Shields
+
+Required for:
+- Welding (with appropriate shade)
+- Cutting operations
+- Chemical splash hazards
+- High-pressure washing
+
+Welding shade requirements:
+- Arc welding: Shade 10-14 (depending on amperage)
+- Gas welding: Shade 4-8
+- Cutting: Shade 3-6
+
+================================================================================
+4. HEARING PROTECTION
+================================================================================
+
+Hearing protection is required when noise levels exceed 85 dBA:
+
+4.1 Equipment Noise Levels (Typical)
+
+Concrete saw: 95-100 dBA - Protection required
+Jackhammer: 100-110 dBA - Protection required
+Pile driver: 105-115 dBA - Double protection required
+Crane operation: 75-85 dBA - Protection recommended
+General site work: 80-90 dBA - Protection required in noisy areas
+
+4.2 Hearing Protection Types
+
+Disposable foam plugs: NRR 29-33 (minimum for most tasks)
+Reusable plugs: NRR 24-27
+Earmuffs: NRR 25-31
+Canal caps: NRR 20-25
+
+For noise > 100 dBA: Use dual protection (plugs + muffs)
+
+================================================================================
+5. HAND PROTECTION
+================================================================================
+
+5.1 Glove Selection Guide
+
+Leather work gloves: General material handling, rough surfaces
+Cut-resistant gloves: Sheet metal, glass, sharp materials (Level A4 minimum)
+Chemical-resistant gloves: Concrete, solvents, chemicals
+Welding gloves: Hot work, welding, cutting
+Insulated gloves: Electrical work (must be tested per ASTM D120)
+Anti-vibration gloves: Jackhammer, power tool operation
+
+5.2 Glove Inspection
+
+- Check for holes, tears, or excessive wear daily
+- Check chemical gloves for swelling or discoloration
+- Replace immediately if compromised
+- Electrical gloves must be tested every 6 months
+
+================================================================================
+6. FOOT PROTECTION
+================================================================================
+
+6.1 Requirements
+
+All safety footwear must meet ASTM F2413 standards:
+- Steel toe or composite toe (I/75 minimum)
+- Puncture-resistant sole (PR rated)
+- Electrical hazard rated (EH) recommended
+- Slip-resistant outsole
+
+6.2 Specific Requirements by Area
+
+General construction: Steel toe, puncture-resistant
+Electrical work: EH-rated, non-conductive
+Concrete work: Waterproof, chemical-resistant
+Welding: Metatarsal guard, quick-release laces
+
+================================================================================
+7. RESPIRATORY PROTECTION
+================================================================================
+
+7.1 Respirator Selection
+
+N95 masks: Dust, non-oil particulates
+P100 masks: Oil-based particulates, lead, asbestos
+Half-face respirator: Organic vapors, paint fumes
+Full-face respirator: Chemical splash, high concentrations
+PAPR: Extended use, high contamination areas
+
+7.2 Fit Testing
+
+All employees using tight-fitting respirators must be fit-tested:
+- Initial fit test before first use
+- Annual fit test thereafter
+- Fit test after significant weight change (±10 kg)
+- Fit test after facial surgery or dental work
+
+================================================================================
+8. FALL PROTECTION PPE
+================================================================================
+
+8.1 Requirements
+
+Fall protection PPE required when working at heights > 1.8 meters (6 feet):
+- Full body harness (ANSI Z359.11)
+- Shock-absorbing lanyard or SRL
+- Appropriate anchorage (5000 lb minimum)
+
+8.2 Harness Inspection
+
+Before each use, inspect:
+- Webbing for cuts, burns, or chemical damage
+- Hardware for cracks, corrosion, or distortion
+- Stitching for broken or pulled threads
+- Labels for legibility
+- D-rings for damage
+
+Annual inspection by competent person required.
+Remove from service after any fall arrest event.
+
+================================================================================
+9. PPE TRAINING REQUIREMENTS
+================================================================================
+
+All personnel must complete:
+- Initial PPE training before site access
+- Task-specific PPE training before specialized work
+- Annual PPE refresher training
+- Documented fit testing (respiratory protection)
+
+Training records maintained in corporate safety database.
+
+================================================================================
+10. PPE VIOLATIONS
+================================================================================
+
+Failure to wear required PPE is a Category A or B safety violation:
+
+First offense: Written warning, mandatory retraining
+Second offense: 3-day suspension without pay
+Third offense: Termination
+
+Not wearing hard hat in active construction area: Immediate removal from site.
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Lisa Wong, PPE Program Manager
+
+Last reviewed: December 1, 2024
+Next review: June 1, 2025
+================================================================================

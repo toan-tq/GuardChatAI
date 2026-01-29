@@ -1,0 +1,326 @@
+SAFECON CONSTRUCTION COMPANY
+HAZARD COMMUNICATION PROGRAM
+Document No: HAZ-001
+Revision: 2.3
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+This Hazard Communication Program ensures that all SafeCon employees are informed about chemical hazards in the workplace and how to protect themselves. This program complies with OSHA's Hazard Communication Standard (29 CFR 1910.1200).
+
+================================================================================
+2. SCOPE
+================================================================================
+
+This program covers all chemicals used at SafeCon worksites including:
+
+- Concrete additives and curing compounds
+- Paints, coatings, and solvents
+- Adhesives and sealants
+- Fuels and lubricants
+- Cleaning chemicals
+- Welding consumables
+
+================================================================================
+3. SAFETY DATA SHEETS (SDS)
+================================================================================
+
+3.1 SDS Availability
+
+Safety Data Sheets must be available for all hazardous chemicals on site:
+- Master SDS binder at site office
+- Electronic SDS accessible via QR codes
+- SDS must be in language workers understand
+
+3.2 SDS Sections
+
+All SDS contain 16 standardized sections:
+1. Identification
+2. Hazard identification
+3. Composition/ingredients
+4. First-aid measures
+5. Fire-fighting measures
+6. Accidental release measures
+7. Handling and storage
+8. Exposure controls/PPE
+9. Physical/chemical properties
+10. Stability and reactivity
+11. Toxicological information
+12. Ecological information
+13. Disposal considerations
+14. Transport information
+15. Regulatory information
+16. Other information
+
+3.3 Requesting SDS
+
+Before any new chemical is brought on site:
+1. Obtain SDS from supplier
+2. Review SDS with safety department
+3. Add to site SDS inventory
+4. Train affected workers
+
+================================================================================
+4. CONTAINER LABELING
+================================================================================
+
+4.1 Original Container Labels
+
+Never remove or deface original container labels. Labels must include:
+- Product identifier
+- Signal word (Danger or Warning)
+- Hazard statements
+- Precautionary statements
+- Pictograms
+- Supplier information
+
+4.2 Secondary Container Labels
+
+When chemicals are transferred to secondary containers:
+- Must be labeled immediately
+- Label must include product name and hazards
+- Exception: Personal use container emptied by end of shift
+
+4.3 GHS Pictograms
+
+Standard GHS pictograms used at SafeCon:
+
+[FLAME] - Flammable materials
+[FLAME OVER CIRCLE] - Oxidizers
+[EXPLODING BOMB] - Explosives
+[SKULL AND CROSSBONES] - Acute toxicity (severe)
+[CORROSION] - Corrosive materials
+[EXCLAMATION MARK] - Irritant, acute toxicity
+[HEALTH HAZARD] - Carcinogen, respiratory sensitizer
+[ENVIRONMENT] - Environmental hazard
+[GAS CYLINDER] - Compressed gases
+
+================================================================================
+5. COMMON CONSTRUCTION CHEMICALS
+================================================================================
+
+5.1 Concrete and Masite Materials
+
+PORTLAND CEMENT
+Hazards: Skin/eye irritation, respiratory irritation, allergic dermatitis
+PPE: Safety glasses, dust mask (N95), chemical-resistant gloves
+First Aid: Wash skin with water, flush eyes 15 minutes
+
+CONCRETE CURING COMPOUNDS
+Hazards: Flammable, skin irritation, respiratory hazard
+PPE: Safety glasses, organic vapor respirator, chemical gloves
+First Aid: Move to fresh air, wash skin
+
+5.2 Paints and Coatings
+
+SOLVENT-BASED PAINTS
+Hazards: Flammable, CNS depression, skin/eye irritation
+PPE: Organic vapor respirator, safety glasses, chemical gloves
+First Aid: Fresh air, remove contaminated clothing
+
+EPOXY COATINGS
+Hazards: Skin sensitizer, eye irritation
+PPE: Nitrile gloves (minimum 8 mil), safety glasses, apron
+First Aid: Wash immediately, do not use solvents on skin
+
+5.3 Solvents
+
+ACETONE
+Hazards: Highly flammable, eye/skin irritation
+PEL: 1000 ppm TWA
+PPE: Safety glasses, nitrile gloves, ventilation
+Storage: Flammable cabinet, away from ignition sources
+
+MINERAL SPIRITS
+Hazards: Flammable, CNS depression, aspiration hazard
+PEL: 100 ppm TWA
+PPE: Organic vapor respirator, chemical gloves
+First Aid: Do NOT induce vomiting if swallowed
+
+METHYL ETHYL KETONE (MEK)
+Hazards: Flammable, eye/skin irritation
+PEL: 200 ppm TWA
+PPE: Organic vapor respirator, safety glasses, gloves
+
+5.4 Fuels
+
+DIESEL FUEL
+Hazards: Combustible, skin irritation
+PPE: Safety glasses, chemical-resistant gloves
+Storage: Approved fuel containers, no smoking within 15 meters
+
+GASOLINE
+Hazards: Extremely flammable, carcinogen (benzene)
+PPE: Organic vapor respirator for prolonged exposure, gloves
+Storage: Approved containers only, no static sources
+
+5.5 Welding Materials
+
+WELDING ROD COATINGS
+Hazards: Metal fumes, respiratory hazard, some contain chromium/manganese
+PPE: Welding respirator, welding helmet, leather gloves
+Ventilation: Required for all welding operations
+
+================================================================================
+6. CHEMICAL STORAGE
+================================================================================
+
+6.1 General Requirements
+
+- Store chemicals in designated areas only
+- Keep containers closed when not in use
+- Store away from heat sources and direct sunlight
+- Maintain clear access to emergency equipment
+- No eating or drinking in chemical storage areas
+
+6.2 Segregation Requirements
+
+NEVER store together:
+- Acids and bases
+- Oxidizers and flammables
+- Water-reactive materials and water sources
+
+6.3 Flammable Storage
+
+Flammable liquids > 25 gallons: Store in approved flammable cabinet
+Flammable liquids > 60 gallons: Store in separate flammable storage room
+
+================================================================================
+7. EXPOSURE MONITORING
+================================================================================
+
+7.1 When Monitoring Required
+
+Exposure monitoring conducted when:
+- Initial introduction of chemical process
+- Change in work practices
+- Employee reports symptoms
+- Periodic verification
+
+7.2 Permissible Exposure Limits (PEL)
+
+Selected PELs for common construction chemicals:
+
+Chemical               | PEL (8-hr TWA)
+-----------------------|---------------
+Silica (crystallite)   | 50 μg/m³
+Asbestos              | 0.1 fiber/cc
+Lead                  | 50 μg/m³
+Carbon monoxide       | 50 ppm
+Hydrogen sulfide      | 20 ppm (ceiling)
+Benzene               | 1 ppm
+
+================================================================================
+8. TRAINING REQUIREMENTS
+================================================================================
+
+8.1 Initial Training
+
+All employees receive HazCom training covering:
+- Location and availability of HazCom program
+- How to read labels and SDS
+- Physical and health hazards of site chemicals
+- Protective measures and PPE
+- Emergency procedures
+
+8.2 Additional Training
+
+Additional training required when:
+- New chemical hazards introduced
+- New work assignment with different chemicals
+- Annual refresher training
+
+================================================================================
+9. NON-ROUTINE TASKS
+================================================================================
+
+Before performing non-routine tasks involving chemicals:
+1. Supervisor must review hazards with workers
+2. Review applicable SDS
+3. Ensure proper PPE available
+4. Establish emergency procedures
+5. Document briefing
+
+Examples of non-routine tasks:
+- Confined space entry with chemical hazards
+- Cleaning chemical spills
+- Emergency repair of chemical systems
+- Tank cleaning
+
+================================================================================
+10. CONTRACTOR REQUIREMENTS
+================================================================================
+
+10.1 SafeCon Responsibilities
+
+- Inform contractors of chemical hazards in work areas
+- Provide access to SDS for SafeCon chemicals
+- Inform contractors of labeling system used
+
+10.2 Contractor Responsibilities
+
+- Provide SDS for any chemicals brought on site
+- Train their workers on chemical hazards
+- Label all chemical containers
+- Follow SafeCon HazCom procedures
+
+================================================================================
+11. EMERGENCY PROCEDURES
+================================================================================
+
+11.1 Chemical Spills
+
+Small spill (< 1 gallon):
+1. Alert nearby workers
+2. Don appropriate PPE
+3. Contain with absorbent materials
+4. Clean up and dispose properly
+
+Large spill (> 1 gallon):
+1. Evacuate area
+2. Call emergency response: (555) 999-0000
+3. Do not attempt cleanup
+4. Prevent entry to area
+
+11.2 Chemical Exposure
+
+Eye exposure:
+1. Flush eyes at eyewash for 15 minutes minimum
+2. Remove contact lenses during flushing
+3. Seek medical attention
+
+Skin exposure:
+1. Remove contaminated clothing
+2. Wash affected area with soap and water
+3. Do NOT use solvents to remove chemicals
+4. Seek medical attention if irritation persists
+
+Inhalation:
+1. Move to fresh air immediately
+2. Call emergency services if difficulty breathing
+3. Begin CPR if not breathing (avoid mouth-to-mouth if toxic substance)
+
+================================================================================
+12. PROGRAM ADMINISTRATION
+================================================================================
+
+Program Administrator: Lisa Wong, Industrial Hygienist
+Phone: (555) 123-4570
+Email: lwong@safecon.com
+
+Responsibilities:
+- Maintain current SDS inventory
+- Conduct exposure monitoring
+- Update HazCom program annually
+- Coordinate employee training
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Lisa Wong, Industrial Hygienist
+
+Last reviewed: October 20, 2024
+Next review: April 20, 2025
+================================================================================

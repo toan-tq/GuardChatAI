@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuardChat AI v2</title>
+    <style>
+        /* ===================================================================
+           THEME COLORS - Toggle between LIGHT and DARK
+           ===================================================================
+
+           CURRENT: LIGHT THEME (Active)
+
+           To switch to DARK theme:
+           1. Comment out the :root section below
+           2. Uncomment the :root.dark-theme section
+           3. Or add class="dark-theme" to <html> tag
+
+        =================================================================== */
+
+        /* LIGHT THEME (Current Active) */
+        :root {
+            --bg-main: #f5f7fa;              /* Main background - light gray-blue */
+            --bg-container: #ffffff;          /* Container background - white */
+            --bg-header: #f8f9fa;            /* Header background - light */
+            --bg-input: #f8f9fa;             /* Input area background */
+            --bg-user-msg: #14b8a6;          /* User message - teal (xanh ngọc) */
+            --bg-bot-msg: #f0f2f5;           /* Bot message - light gray */
+            --bg-controls: #ffffff;          /* Controls bar - white */
+
+            --text-primary: #1a1a1a;         /* Primary text - dark */
+            --text-secondary: #666666;       /* Secondary text - gray */
+            --text-user-msg: #ffffff;        /* User message text - white */
+            --text-bot-msg: #1a1a1a;         /* Bot message text - dark */
+            --text-heading: #14b8a6;         /* Headings - teal (xanh ngọc) */
+
+            --border-color: #e0e0e0;         /* Border color - light gray */
+            --shadow-color: rgba(0,0,0,0.1); /* Shadow - subtle */
+            --scrollbar-track: #f0f0f0;      /* Scrollbar track */
+            --scrollbar-thumb: #c0c0c0;      /* Scrollbar thumb */
+        }
+
+        /* DARK THEME (Commented - Uncomment to activate)
+        :root {
+            --bg-main: #0f0f1a;
+            --bg-container: #1a1a2e;
+            --bg-header: #252542;
+            --bg-input: #252542;
+            --bg-user-msg: #14b8a6;
+            --bg-bot-msg: #252542;
+            --bg-controls: #1a1a2e;
+
+            --text-primary: #ffffff;
+            --text-secondary: #aaaaaa;
+            --text-user-msg: #ffffff;
+            --text-bot-msg: #eeeeee;
+            --text-heading: #14b8a6;
+
+            --border-color: rgba(255,255,255,0.1);
+            --shadow-color: rgba(0,0,0,0.4);
+            --scrollbar-track: #1a1a2e;
+            --scrollbar-thumb: #252542;
+        }
+        */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--bg-main);
+            color: var(--text-primary);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 900px;
+            height: 90vh;
+            background: var(--bg-container);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 8px 32px var(--shadow-color);
+            border: 1px solid var(--border-color);
+        }
+
+        .header {
+            padding: 20px;
+            background: var(--bg-header);
+            border-radius: 12px 12px 0 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .header h1 {
+            font-size: 20px;
+            color: var(--text-heading);
+            margin-bottom: 16px;
+        }
+
+        .mode-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .mode-btn {
+            flex: 1;
+            padding: 12px;
+            background: var(--bg-container);
+            border: 2px solid var(--border-color);
+            color: var(--text-secondary);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .mode-btn:hover {
+            border-color: #14b8a6;
+        }
+
+        .mode-btn.active {
+            border-color: #14b8a6;
+            color: #14b8a6;
+            background: rgba(20, 184, 166, 0.1);
+        }
+
+        .mode-label {
+            font-size: 13px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .mode-desc {
+            font-size: 11px;
+            opacity: 0.7;
+        }
+
+        .messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .message {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .user-msg {
+            background: var(--bg-user-msg);
+            color: var(--text-user-msg);
+            padding: 12px 16px;
+            border-radius: 12px;
+            align-self: flex-end;
+            max-width: 70%;
+            font-size: 15px;
+        }
+
+        .bot-msg {
+            background: var(--bg-bot-msg);
+            color: var(--text-bot-msg);
+            padding: 16px;
+            padding-top: 40px; /* Space for buttons */
+            border-radius: 12px;
+            max-width: 80%;
+            font-size: 15px;
+            line-height: 1.6;
+            word-wrap: break-word;
+            position: relative;
+            transition: max-height 0.3s ease;
+            border: 1px solid var(--border-color);
+        }
+
+        .bot-msg.collapsed {
+            max-height: 150px;
+            overflow: hidden;
+        }
+
+        .bot-msg.collapsed::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to bottom, transparent, var(--bg-bot-msg));
+            pointer-events: none;
+        }
+
+        .message-actions {
+            position: absolute;
+            top: 8px;
+            right: 12px;
+            display: flex;
+            gap: 6px;
+            z-index: 10;
+        }
+
+        .action-btn {
+            background: var(--bg-container);
+            border: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .action-btn:hover {
+            background: #f5f5f5;
+            color: var(--text-primary);
+            border-color: #999;
+        }
+
+        .action-btn.copied {
+            background: rgba(76, 175, 80, 0.2);
+            color: #4caf50;
+            border-color: #4caf50;
+        }
+
+        /* Markdown styling inside bot messages */
+        .bot-msg h1, .bot-msg h2, .bot-msg h3, .bot-msg h4 {
+            margin: 12px 0 8px 0;
+            color: #14b8a6;
+            font-weight: 600;
+        }
+
+        .bot-msg h1 { font-size: 20px; }
+        .bot-msg h2 { font-size: 18px; }
+        .bot-msg h3 { font-size: 16px; }
+        .bot-msg h4 { font-size: 15px; }
+
+        .bot-msg p {
+            margin: 8px 0;
+        }
+
+        .bot-msg ul, .bot-msg ol {
+            margin: 8px 0;
+            padding-left: 24px;
+        }
+
+        .bot-msg li {
+            margin: 4px 0;
+        }
+
+        .bot-msg code {
+            background: rgba(0, 0, 0, 0.05);
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            color: #14b8a6;
+        }
+
+        .bot-msg pre {
+            background: #f5f5f5;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+            margin: 8px 0;
+            border: 1px solid var(--border-color);
+        }
+
+        .bot-msg pre code {
+            background: none;
+            padding: 0;
+            color: #2e7d32;
+        }
+
+        .bot-msg strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .bot-msg em {
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+
+        .bot-msg a {
+            color: #14b8a6;
+            text-decoration: underline;
+        }
+
+        .bot-msg blockquote {
+            border-left: 3px solid #14b8a6;
+            padding-left: 12px;
+            margin: 8px 0;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        .bot-msg hr {
+            border: none;
+            border-top: 1px solid var(--border-color);
+            margin: 12px 0;
+        }
+
+        .bot-msg table {
+            border-collapse: collapse;
+            margin: 8px 0;
+            width: 100%;
+        }
+
+        .bot-msg th, .bot-msg td {
+            border: 1px solid var(--border-color);
+            padding: 8px;
+            text-align: left;
+        }
+
+        .bot-msg th {
+            background: rgba(20, 184, 166, 0.1);
+            font-weight: 600;
+        }
+
+        .input-area {
+            padding: 20px;
+            background: var(--bg-input);
+            border-radius: 0 0 12px 12px;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            gap: 12px;
+        }
+
+        #messageInput {
+            flex: 1;
+            background: var(--bg-container);
+            border: 2px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+            transition: border 0.2s;
+            resize: vertical;
+            min-height: 48px;
+            max-height: 200px;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.5;
+        }
+
+        #messageInput:focus {
+            border-color: #14b8a6;
+        }
+
+        #sendBtn {
+            background: #14b8a6;
+            color: white;
+            border: none;
+            padding: 12px 32px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        #sendBtn:hover {
+            background: #0d9488;
+        }
+
+        #sendBtn:disabled {
+            background: #555;
+            cursor: not-allowed;
+        }
+
+        .messages::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .messages::-webkit-scrollbar-track {
+            background: var(--scrollbar-track);
+        }
+
+        .messages::-webkit-scrollbar-thumb {
+            background: var(--scrollbar-thumb);
+            border-radius: 4px;
+        }
+
+        .messages::-webkit-scrollbar-thumb:hover {
+            background: #14b8a6;
+        }
+
+        .typing {
+            color: #888;
+            font-style: italic;
+        }
+
+        .controls-bar {
+            display: none;
+            padding: 12px 20px;
+            background: var(--bg-controls);
+            border-bottom: 1px solid var(--border-color);
+            gap: 20px;
+            align-items: center;
+            font-size: 13px;
+        }
+
+        .controls-bar.show {
+            display: flex;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .control-group label {
+            color: var(--text-secondary);
+        }
+
+        .control-group input[type="number"] {
+            width: 60px;
+            background: var(--bg-container);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 4px 8px;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .control-group input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+
+        .sources {
+            margin-top: 12px;
+            padding: 12px;
+            background: rgba(20, 184, 166, 0.1);
+            border-left: 3px solid #14b8a6;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        .sources-title {
+            font-weight: 600;
+            color: #14b8a6;
+            margin-bottom: 8px;
+        }
+
+        .source-item {
+            padding: 6px 0;
+            color: #ccc;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .source-item:last-child {
+            border-bottom: none;
+        }
+
+        .similarity {
+            display: inline-block;
+            padding: 2px 6px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 3px;
+            font-size: 11px;
+            margin-left: 8px;
+        }
+
+        .similarity.high {
+            background: rgba(76, 175, 80, 0.2);
+            color: #4caf50;
+        }
+
+        .similarity.medium {
+            background: rgba(255, 193, 7, 0.2);
+            color: #ffc107;
+        }
+
+        .similarity.low {
+            background: rgba(244, 67, 54, 0.2);
+            color: #f44336;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ GuardChat AI v2</h1>
+            <div class="mode-buttons">
+                <button class="mode-btn" data-mode="rag">
+                    <span class="mode-label">📄 Documents</span>
+                    <span class="mode-desc">Company docs only</span>
+                </button>
+                <button class="mode-btn" data-mode="llm">
+                    <span class="mode-label">🔀 Hybrid</span>
+                    <span class="mode-desc">Docs + AI knowledge</span>
+                </button>
+                <button class="mode-btn active" data-mode="direct">
+                    <span class="mode-label">🤖 AI Chat</span>
+                    <span class="mode-desc">General Q&A</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="controls-bar" id="controlsBar">
+            <div class="control-group">
+                <label>Top K:</label>
+                <input type="number" id="topK" value="5" min="1" max="10">
+            </div>
+            <div class="control-group">
+                <label>Min Similarity:</label>
+                <input type="number" id="minSimilarity" value="0.3" min="0" max="1" step="0.1">
+            </div>
+            <div class="control-group">
+                <input type="checkbox" id="showSources" checked>
+                <label for="showSources">Show sources</label>
+            </div>
+        </div>
+
+        <div class="messages" id="messages">
+            <!-- Messages will be added here -->
+        </div>
+
+        <div class="input-area">
+            <textarea
+                id="messageInput"
+                placeholder="Ask anything... (Shift+Enter for new line)"
+                autocomplete="off"
+                rows="1"
+            ></textarea>
+            <button id="sendBtn">Send</button>
+        </div>
+    </div>
+
+    <!-- Markdown parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked@11.1.1/marked.min.js"></script>
+    <!-- DOMPurify for XSS protection -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.8/dist/purify.min.js"></script>
+
+    <script>
+        const messagesDiv = document.getElementById('messages');
+        const messageInput = document.getElementById('messageInput');
+        const sendBtn = document.getElementById('sendBtn');
+        const modeButtons = document.querySelectorAll('.mode-btn');
+        const controlsBar = document.getElementById('controlsBar');
+        const topKInput = document.getElementById('topK');
+        const minSimilarityInput = document.getElementById('minSimilarity');
+        const showSourcesCheckbox = document.getElementById('showSources');
+
+        let chatHistory = [];
+        let selectedMode = 'direct'; // Default: AI Chat
+        let currentSources = []; // Store sources from last response
+
+        // Send message
+        async function sendMessage() {
+            const question = messageInput.value.trim();
+            if (!question) return;
+
+            // Disable input
+            messageInput.disabled = true;
+            sendBtn.disabled = true;
+            messageInput.value = '';
+            messageInput.style.height = 'auto'; // Reset height
+
+            // Add user message to UI
+            addUserMessage(question);
+
+            // Create bot message placeholder
+            const botMsgDiv = addBotMessage('');
+
+            // Call API with streaming
+            try {
+                const requestBody = {
+                    question: question,
+                    stream: true,
+                    mode: selectedMode,
+                    history: chatHistory
+                };
+
+                // Add top_k and min_similarity for RAG modes
+                if (selectedMode !== 'direct') {
+                    requestBody.top_k = parseInt(topKInput.value);
+                    requestBody.min_similarity = parseFloat(minSimilarityInput.value);
+                }
+
+                const response = await fetch('/api/ask', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(requestBody)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+
+                // Read stream
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+                let buffer = '';
+                let fullText = '';
+                currentSources = [];
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    buffer += decoder.decode(value, { stream: true });
+                    const lines = buffer.split('\n');
+                    buffer = lines.pop() || '';
+
+                    for (const line of lines) {
+                        if (line.startsWith('data: ')) {
+                            try {
+                                const data = JSON.parse(line.slice(6));
+                                if (data.type === 'token' && data.content) {
+                                    fullText += data.content;
+                                    // Render markdown in real-time
+                                    renderMarkdown(botMsgDiv, fullText);
+                                    scrollToBottom();
+                                } else if (data.type === 'sources' && data.sources) {
+                                    currentSources = data.sources;
+                                }
+                            } catch (e) {
+                                console.error('Parse error:', e);
+                            }
+                        }
+                    }
+                }
+
+                // Show sources if enabled and available
+                if (showSourcesCheckbox.checked && currentSources.length > 0) {
+                    addSources(botMsgDiv.parentElement, currentSources);
+                }
+
+                // Add action buttons (collapse/expand, copy)
+                addMessageActions(botMsgDiv, fullText);
+
+                // Update history
+                chatHistory.push({ role: 'user', content: question });
+                chatHistory.push({ role: 'assistant', content: fullText });
+
+                // Limit history
+                if (chatHistory.length > 20) {
+                    chatHistory = chatHistory.slice(-20);
+                }
+
+            } catch (error) {
+                console.error('Error:', error);
+                botMsgDiv.textContent = '❌ Error: ' + error.message;
+                botMsgDiv.style.color = '#14b8a6';
+            } finally {
+                // Re-enable input
+                messageInput.disabled = false;
+                sendBtn.disabled = false;
+                messageInput.focus();
+            }
+        }
+
+        // Add user message to UI
+        function addUserMessage(text) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = 'message';
+            msgDiv.innerHTML = `<div class="user-msg">${escapeHtml(text)}</div>`;
+            messagesDiv.appendChild(msgDiv);
+            scrollToBottom();
+        }
+
+        // Add bot message to UI
+        function addBotMessage(text) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = 'message';
+            const botMsg = document.createElement('div');
+            botMsg.className = 'bot-msg';
+            if (text) {
+                renderMarkdown(botMsg, text);
+            } else {
+                botMsg.textContent = 'Thinking...';
+            }
+            msgDiv.appendChild(botMsg);
+            messagesDiv.appendChild(msgDiv);
+            scrollToBottom();
+            return botMsg;
+        }
+
+        // Render markdown safely
+        function renderMarkdown(element, text) {
+            try {
+                // Parse markdown to HTML
+                const rawHtml = marked.parse(text);
+                // Sanitize HTML to prevent XSS
+                const cleanHtml = DOMPurify.sanitize(rawHtml);
+                // Set innerHTML safely
+                element.innerHTML = cleanHtml;
+            } catch (e) {
+                console.error('Markdown rendering error:', e);
+                // Fallback to plain text
+                element.textContent = text;
+            }
+        }
+
+        // Add action buttons to message
+        function addMessageActions(botMsgDiv, plainText) {
+            // Store plain text for copying
+            botMsgDiv.dataset.plaintext = plainText;
+
+            // Create actions container
+            const actionsDiv = document.createElement('div');
+            actionsDiv.className = 'message-actions';
+
+            // Collapse/Expand button
+            const collapseBtn = document.createElement('button');
+            collapseBtn.className = 'action-btn collapse-btn';
+            collapseBtn.innerHTML = '🔼 Collapse';
+            collapseBtn.onclick = () => toggleCollapse(botMsgDiv, collapseBtn);
+
+            // Copy button
+            const copyBtn = document.createElement('button');
+            copyBtn.className = 'action-btn copy-btn';
+            copyBtn.innerHTML = '📋 Copy';
+            copyBtn.onclick = () => copyMessage(botMsgDiv, copyBtn);
+
+            actionsDiv.appendChild(collapseBtn);
+            actionsDiv.appendChild(copyBtn);
+            botMsgDiv.appendChild(actionsDiv);
+        }
+
+        // Toggle collapse/expand
+        function toggleCollapse(botMsgDiv, button) {
+            botMsgDiv.classList.toggle('collapsed');
+
+            if (botMsgDiv.classList.contains('collapsed')) {
+                button.innerHTML = '🔽 Expand';
+            } else {
+                button.innerHTML = '🔼 Collapse';
+            }
+        }
+
+        // Copy message to clipboard
+        async function copyMessage(botMsgDiv, button) {
+            const plainText = botMsgDiv.dataset.plaintext || botMsgDiv.textContent;
+
+            try {
+                await navigator.clipboard.writeText(plainText);
+
+                // Visual feedback
+                const originalHtml = button.innerHTML;
+                button.innerHTML = '✅ Copied!';
+                button.classList.add('copied');
+
+                // Reset after 2 seconds
+                setTimeout(() => {
+                    button.innerHTML = originalHtml;
+                    button.classList.remove('copied');
+                }, 2000);
+            } catch (err) {
+                console.error('Copy failed:', err);
+                button.innerHTML = '❌ Failed';
+                setTimeout(() => {
+                    button.innerHTML = '📋 Copy';
+                }, 2000);
+            }
+        }
+
+        // Add sources display
+        function addSources(messageDiv, sources) {
+            const sourcesDiv = document.createElement('div');
+            sourcesDiv.className = 'sources';
+
+            const title = document.createElement('div');
+            title.className = 'sources-title';
+            title.textContent = `📚 Sources used (${sources.length} documents):`;
+            sourcesDiv.appendChild(title);
+
+            sources.forEach(source => {
+                const sourceItem = document.createElement('div');
+                sourceItem.className = 'source-item';
+
+                const location = source.is_text_file
+                    ? `line ${source.page_or_line}`
+                    : `page ${source.page_or_line}`;
+
+                const simValue = source.similarity || 0;
+                const simClass = simValue >= 0.7 ? 'high' : simValue >= 0.5 ? 'medium' : 'low';
+
+                sourceItem.innerHTML = `
+                    📄 ${source.file_name} (${location})
+                    <span class="similarity ${simClass}">${(simValue * 100).toFixed(0)}%</span>
+                `;
+
+                sourcesDiv.appendChild(sourceItem);
+            });
+
+            messageDiv.appendChild(sourcesDiv);
+            scrollToBottom();
+        }
+
+        // Escape HTML
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Scroll to bottom
+        function scrollToBottom() {
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        // Auto-resize textarea
+        function autoResize() {
+            messageInput.style.height = 'auto';
+            messageInput.style.height = Math.min(messageInput.scrollHeight, 200) + 'px';
+        }
+
+        // Mode button clicks
+        modeButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                modeButtons.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                // Update selected mode
+                selectedMode = btn.dataset.mode;
+
+                // Show/hide controls bar for RAG modes
+                if (selectedMode === 'rag' || selectedMode === 'llm') {
+                    controlsBar.classList.add('show');
+                } else {
+                    controlsBar.classList.remove('show');
+                }
+
+                console.log(`📌 Mode changed to: ${selectedMode}`);
+            });
+        });
+
+        // Event listeners
+        sendBtn.addEventListener('click', sendMessage);
+        messageInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault(); // Prevent new line
+                sendMessage();
+            }
+        });
+        messageInput.addEventListener('input', autoResize);
+
+        // Focus input on load
+        messageInput.focus();
+
+        console.log('🛡️ GuardChat AI v2 - Clean & Simple');
+        console.log(`📌 Default mode: ${selectedMode}`);
+    </script>
+</body>
+</html>

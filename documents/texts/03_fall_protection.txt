@@ -1,0 +1,283 @@
+SAFECON CONSTRUCTION COMPANY
+FALL PROTECTION PROGRAM
+Document No: FP-001
+Revision: 2.8
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Falls are the leading cause of death in construction, accounting for approximately 35% of all construction fatalities. This Fall Protection Program establishes requirements to protect workers from fall hazards at SafeCon Construction worksites.
+
+================================================================================
+2. SCOPE
+================================================================================
+
+This program applies to all work activities where employees are exposed to fall hazards of 1.8 meters (6 feet) or greater, including but not limited to:
+
+- Roof work
+- Scaffold work
+- Steel erection
+- Work on ladders
+- Work near floor openings
+- Work near excavations
+- Work on elevated platforms
+
+================================================================================
+3. FALL PROTECTION HIERARCHY
+================================================================================
+
+SafeCon follows the hierarchy of fall protection controls:
+
+PRIORITY 1: ELIMINATION
+- Design work to be performed at ground level when possible
+- Use prefabrication to minimize work at heights
+
+PRIORITY 2: PASSIVE FALL PROTECTION
+- Guardrail systems
+- Safety nets
+- Covers over openings
+
+PRIORITY 3: FALL RESTRAINT
+- Systems that prevent workers from reaching fall hazard
+
+PRIORITY 4: FALL ARREST
+- Personal fall arrest systems (PFAS)
+- Used only when other methods not feasible
+
+================================================================================
+4. GUARDRAIL REQUIREMENTS
+================================================================================
+
+4.1 Standard Guardrail Specifications
+
+Top rail height: 1.0 - 1.1 meters (39-45 inches)
+Mid rail height: Midway between top rail and walking surface
+Toe board height: Minimum 10 cm (4 inches)
+
+4.2 Strength Requirements
+
+Top rail: Withstand 90 kg (200 lb) force in any direction
+Mid rail: Withstand 68 kg (150 lb) force in any direction
+Posts: Spaced maximum 2.4 meters (8 feet) apart
+
+4.3 Materials
+
+Acceptable materials:
+- Steel pipe (minimum 4 cm diameter)
+- Steel tubing (minimum 5 cm x 5 cm)
+- Timber (minimum 5 cm x 10 cm)
+- Wire rope (minimum 6 mm diameter, flagged every 2 meters)
+
+================================================================================
+5. PERSONAL FALL ARREST SYSTEMS (PFAS)
+================================================================================
+
+5.1 Components
+
+A complete PFAS consists of:
+1. Full body harness (ANSI Z359.11)
+2. Connecting device (lanyard or SRL)
+3. Anchorage point
+
+5.2 Full Body Harness Requirements
+
+- Must have dorsal D-ring for fall arrest
+- Side D-rings for positioning only
+- Chest D-ring for ladder climbing systems
+- Must fit snugly without restricting movement
+- Must be inspected before each use
+
+5.3 Lanyard Requirements
+
+Shock-absorbing lanyards:
+- Maximum length: 1.8 meters (6 feet)
+- Must limit maximum arrest force to 8 kN (1,800 lbf)
+- Must be attached to dorsal D-ring
+
+Self-retracting lifelines (SRL):
+- Preferred for greater mobility
+- Must be rated for vertical or horizontal use as applicable
+- Leading edge SRLs required when sharp edge exposure exists
+
+5.4 Anchorage Requirements
+
+Minimum anchorage strength: 22.2 kN (5,000 lb) per attached worker
+OR designed by qualified person with safety factor of 2
+
+Acceptable anchorage points:
+- Engineered anchor points
+- Structural steel members (minimum 10 cm wide)
+- Concrete anchors (minimum 13 mm diameter, 10 cm embedment)
+
+NOT acceptable as anchorage:
+- Guardrails
+- Conduit
+- Scaffolding (unless specifically designed)
+- Ladders
+- Vents or pipes
+
+================================================================================
+6. FALL CLEARANCE CALCULATIONS
+================================================================================
+
+Before using PFAS, calculate required fall clearance:
+
+6.1 Calculation Formula
+
+Total fall distance = Free fall + Deceleration + Harness stretch + Height
+
+Components:
+- Free fall distance: Lanyard length (max 1.8 m)
+- Deceleration distance: 1.1 m (shock absorber deployment)
+- Harness stretch: 0.3 m
+- Worker height (D-ring to feet): 1.5 m
+- Safety margin: 0.6 m
+
+MINIMUM CLEARANCE = 1.8 + 1.1 + 0.3 + 1.5 + 0.6 = 5.3 meters (17.4 feet)
+
+6.2 Reduced Clearance Options
+
+If clearance is limited:
+- Use shorter lanyards
+- Use self-retracting lifelines (reduce free fall to < 0.6 m)
+- Use fall restraint instead of fall arrest
+
+================================================================================
+7. LADDER SAFETY
+================================================================================
+
+7.1 Portable Ladder Requirements
+
+- Extend 1 meter (3 feet) above landing
+- Secured at top, bottom, or both
+- 4:1 angle (1 meter out for every 4 meters up)
+- Three-point contact at all times
+- No carrying tools by hand while climbing
+
+7.2 Fixed Ladder Requirements
+
+- Cage or ladder safety system required above 7.3 meters (24 feet)
+- Rest platforms every 9 meters (30 feet)
+- Minimum 40 cm (16 inches) clear width
+
+================================================================================
+8. SCAFFOLD REQUIREMENTS
+================================================================================
+
+8.1 General Requirements
+
+- Guardrails required when platform height > 3 meters (10 feet)
+- Fully planked platforms (no gaps > 2.5 cm)
+- Access ladder or stair for platforms > 0.6 meters high
+- Inspected by competent person before each shift
+
+8.2 Scaffold Capacity
+
+Light duty: 25 lb/sq ft (1.2 kPa)
+Medium duty: 50 lb/sq ft (2.4 kPa)
+Heavy duty: 75 lb/sq ft (3.6 kPa)
+
+Never exceed rated capacity.
+
+================================================================================
+9. ROOF WORK
+================================================================================
+
+9.1 Low-Slope Roofs (≤ 4:12 pitch)
+
+Within 1.8 m of edge: Guardrails, safety net, or PFAS required
+Work area > 1.8 m from edge: Warning line system acceptable
+
+Warning line requirements:
+- Minimum 0.9 m high (34 inches)
+- Flagged every 1.8 m
+- Minimum 1.8 m from roof edge
+
+9.2 Steep Roofs (> 4:12 pitch)
+
+PFAS required for all work regardless of distance from edge.
+
+================================================================================
+10. FLOOR AND WALL OPENINGS
+================================================================================
+
+10.1 Floor Openings
+
+Any opening > 5 cm (2 inches) must be:
+- Covered with secured cover capable of supporting 2x expected load
+- OR protected with guardrails
+
+Covers must be marked "HOLE" or "COVER"
+
+10.2 Wall Openings
+
+Wall openings with drop > 1.2 m (4 feet) require:
+- Guardrails if opening is > 75 cm wide
+- OR personal fall arrest/restraint
+
+================================================================================
+11. TRAINING REQUIREMENTS
+================================================================================
+
+All workers exposed to fall hazards must receive training on:
+
+11.1 Initial Training (Before starting work)
+
+- Fall hazard recognition
+- Fall protection equipment use
+- Inspection procedures
+- Rescue procedures
+
+11.2 Retraining Required When:
+
+- Changes in fall protection systems
+- Worker demonstrates lack of knowledge
+- Annual refresher (SafeCon requirement)
+
+================================================================================
+12. RESCUE PROCEDURES
+================================================================================
+
+12.1 Self-Rescue
+
+Workers must attempt self-rescue when possible:
+- Use trauma straps to relieve leg strap pressure
+- Signal for help
+- Attempt to reach stable platform
+
+12.2 Assisted Rescue
+
+Rescue must be initiated within 6 minutes of a fall:
+- Suspension trauma can occur within 15 minutes
+- All sites must have rescue plan before work begins
+- Rescue equipment must be on-site and ready
+
+Required rescue equipment:
+- Rescue descent device or system
+- Backup rescue method
+- First aid kit
+- Trained rescue personnel
+
+================================================================================
+13. INCIDENT REPORTING
+================================================================================
+
+Report immediately to supervisor:
+
+- Any fall arrest event (even if uninjured)
+- Near-miss fall incidents
+- Damaged fall protection equipment
+- Unsafe conditions
+
+All fall arrest equipment must be removed from service and inspected by competent person after any fall event.
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+David Lee, Fall Protection Program Manager
+
+Last reviewed: November 15, 2024
+Next review: May 15, 2025
+================================================================================

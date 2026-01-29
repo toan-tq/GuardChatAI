@@ -1,0 +1,377 @@
+SAFECON CONSTRUCTION COMPANY
+EXCAVATION AND TRENCHING SAFETY
+Document No: EXC-001
+Revision: 2.2
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Cave-ins are the greatest risk to workers in excavations, causing approximately 40 deaths annually in construction. This program establishes requirements for safe excavation and trenching operations at SafeCon worksites.
+
+================================================================================
+2. DEFINITIONS
+================================================================================
+
+EXCAVATION
+Any man-made cut, cavity, trench, or depression in the earth formed by earth removal.
+
+TRENCH
+A narrow excavation where the depth exceeds the width (width < 4.5 meters).
+
+COMPETENT PERSON
+One who can identify hazards and has authority to eliminate them immediately.
+
+PROTECTIVE SYSTEM
+Method of protecting workers from cave-ins: sloping, benching, shoring, or shielding.
+
+================================================================================
+3. COMPETENT PERSON REQUIREMENTS
+================================================================================
+
+A competent person must be on site whenever work is performed in or around excavations.
+
+3.1 Qualifications
+
+Must be able to:
+- Identify existing and predictable hazards
+- Classify soil type
+- Select appropriate protective systems
+- Conduct inspections
+- Authority to stop work immediately
+
+3.2 Responsibilities
+
+- Daily inspections before work and after any hazard-increasing event
+- Soil classification testing
+- Ensuring protective systems installed properly
+- Monitoring water removal equipment
+- Maintaining safe access/egress
+
+================================================================================
+4. SOIL CLASSIFICATION
+================================================================================
+
+4.1 Soil Types
+
+TYPE A (Most stable)
+- Clay, silty clay, or hardpan
+- Unconfined compressive strength: > 144 kPa (1.5 tsf)
+- No fissures, seepage, or vibration
+- Not previously disturbed
+
+TYPE B (Medium stability)
+- Silt, sandy loam, medium clay
+- Previously disturbed Type A soil
+- Unconfined compressive strength: 48-144 kPa (0.5-1.5 tsf)
+
+TYPE C (Least stable)
+- Gravel, sand, sandy clay
+- Soil with seepage
+- Unconfined compressive strength: < 48 kPa (0.5 tsf)
+- Submerged or freely seeping soil
+
+4.2 Classification Tests
+
+VISUAL TESTS:
+- Particle size and type
+- Fissures and cracks
+- Layers and seepage
+- Previously disturbed soil
+
+MANUAL TESTS:
+- Plasticity (roll into thread)
+- Dry strength (crumble test)
+- Thumb penetration
+- Pocket penetrometer
+
+When in doubt, classify as Type C.
+
+================================================================================
+5. PROTECTIVE SYSTEMS
+================================================================================
+
+5.1 Sloping
+
+Cut back trench walls to angles not steeper than:
+
+Soil Type | Maximum Slope (H:V)
+----------|--------------------
+Type A    | 3/4:1 (53 degrees)
+Type B    | 1:1 (45 degrees)
+Type C    | 1.5:1 (34 degrees)
+
+5.2 Benching
+
+Stepping trench walls. NOT permitted in Type C soil.
+
+Maximum bench height:
+- Type A: 1.2 m (4 feet)
+- Type B: 1.2 m (4 feet)
+
+5.3 Shoring
+
+Provides support to prevent cave-in:
+- Timber shoring
+- Aluminum hydraulic shoring
+- Pneumatic shoring
+
+Must be installed from top down, removed from bottom up.
+
+5.4 Shielding (Trench Boxes)
+
+Steel or aluminum boxes protect workers inside:
+- Must extend at least 0.5 m (18 inches) above surrounding ground
+- Or soil must be sloped back to box
+- No more than 0.6 m (2 feet) gap between box and trench wall
+- Cannot be used with sloped excavations unless designed for it
+
+================================================================================
+6. EXCAVATION REQUIREMENTS
+================================================================================
+
+6.1 Pre-Excavation
+
+BEFORE any excavation:
+1. Contact 811 for utility locating (48 hours minimum)
+2. Determine soil classification
+3. Select protective system
+4. Identify spoil pile location (minimum 0.6 m from edge)
+5. Plan access/egress points
+6. Arrange for water removal if needed
+
+6.2 Access and Egress
+
+Excavations > 1.2 m (4 feet) deep:
+- Safe means of egress required
+- Maximum 7.6 m (25 feet) travel to access point
+- Ladders extend 1 m (3 feet) above landing
+- Ramps must have cleats if sloped > 1:8
+
+6.3 Exposure to Falling Loads
+
+Workers protected from:
+- Falling excavated materials
+- Mobile equipment
+- Loads handled by lifting equipment
+
+No workers permitted under suspended loads.
+
+================================================================================
+7. DAILY INSPECTIONS
+================================================================================
+
+Competent person must inspect:
+
+7.1 Before Each Shift
+
+- Protective systems
+- Adjacent areas for cracks/settling
+- Access/egress
+- Air quality (if potential hazard)
+- Water accumulation
+
+7.2 After Hazard-Increasing Occurrence
+
+- Rainstorm or flooding
+- Vibration from equipment or traffic
+- Any sign of distress in protective system
+- Change in soil conditions
+
+7.3 Documentation
+
+Record in excavation inspection log:
+- Date, time, inspector name
+- Weather conditions
+- Soil conditions
+- Protective system condition
+- Deficiencies found and corrected
+
+================================================================================
+8. WATER HAZARDS
+================================================================================
+
+8.1 Water Removal
+
+If water accumulates:
+- Remove by pumping before workers enter
+- Monitor continuously during work
+- Use shoring designed for water conditions
+
+8.2 Special Precautions
+
+If runoff expected:
+- Diversion ditches
+- Dikes or berms
+- Control runoff from adjacent areas
+
+Never enter excavation with accumulated water unless:
+- Protective systems designed for water
+- Water continuously removed
+- Competent person monitors conditions
+
+================================================================================
+9. UNDERGROUND UTILITIES
+================================================================================
+
+9.1 Locating Utilities
+
+Call 811 at least 48 hours before excavating.
+
+After locates:
+- Verify marks against records
+- Hand dig within 0.6 m (2 feet) of marks
+- Support exposed utilities
+
+9.2 Working Around Utilities
+
+GAS LINES:
+- No sparking tools within 1.5 m
+- Continuous atmospheric monitoring
+- Emergency contact numbers posted
+
+ELECTRICAL:
+- Maintain 3 m clearance from high voltage
+- Hand dig only near electrical
+- Assume damaged conduit is energized
+
+WATER/SEWER:
+- Support exposed pipes
+- Beware of collapse potential
+- Monitor for atmospheric hazards (sewers)
+
+================================================================================
+10. HAZARDOUS ATMOSPHERES
+================================================================================
+
+10.1 When Testing Required
+
+Test atmosphere when:
+- Excavation > 1.2 m deep
+- Hazardous atmosphere possible
+- Near landfill, gas lines, or contamination
+- Workers report symptoms
+
+10.2 Acceptable Levels
+
+Oxygen: 19.5% - 23.5%
+Flammable gas: < 10% LEL
+Toxic gases: Below PEL
+
+10.3 Controls
+
+If hazardous atmosphere detected:
+- Ventilate before entry
+- Continuous monitoring
+- Emergency rescue equipment available
+- Follow confined space procedures if applicable
+
+================================================================================
+11. MOBILE EQUIPMENT
+================================================================================
+
+11.1 Near Excavations
+
+When equipment operates near excavation edge:
+- Soil must support equipment weight
+- Minimum setback from edge (varies by soil/depth)
+- Use stop logs or barriers
+
+11.2 Warning Systems
+
+Required when mobile equipment approaches excavation:
+- Barricades
+- Ground guides
+- Warning lights/alarms
+- Mechanical stops
+
+11.3 Spoil Piles
+
+- Minimum 0.6 m (2 feet) from excavation edge
+- Further for deep excavations
+- Never place near edge on sloped ground
+
+================================================================================
+12. CROSSING EXCAVATIONS
+================================================================================
+
+12.1 Walkways
+
+For excavations workers must cross:
+- Width minimum 0.5 m (20 inches)
+- Guardrails if walkway > 1.8 m above excavation floor
+- Standard guardrails: top rail, mid rail, toe board
+
+12.2 Vehicle Crossings
+
+Structural design required for vehicles crossing excavations.
+
+================================================================================
+13. EMERGENCY RESPONSE
+================================================================================
+
+13.1 Cave-In Response
+
+NEVER enter collapsed excavation to rescue.
+
+1. Call 911 immediately
+2. Account for all workers
+3. Mark location of buried workers if known
+4. Keep bystanders away
+5. Wait for trained rescue team
+
+13.2 Rescue Equipment On Site
+
+When workers in excavations > 1.2 m:
+- Ladder for rescue access
+- Emergency retrieval equipment
+- First aid kit
+- Communication device
+
+================================================================================
+14. TRAINING
+================================================================================
+
+14.1 Workers
+
+All workers in/around excavations:
+- Hazard recognition
+- Protective system limitations
+- Emergency procedures
+- When to report hazards
+
+14.2 Competent Persons
+
+Additional training:
+- Soil classification
+- Protective system selection
+- Inspection procedures
+- OSHA requirements
+
+================================================================================
+15. CHECKLIST SUMMARY
+================================================================================
+
+BEFORE EXCAVATION:
+[ ] 811 called and utilities marked
+[ ] Soil classified
+[ ] Protective system selected
+[ ] Competent person assigned
+[ ] Access/egress planned
+
+DAILY:
+[ ] Inspection completed by competent person
+[ ] Protective systems in place
+[ ] Spoil piles 0.6 m from edge
+[ ] Access within 7.6 m
+[ ] Atmosphere tested (if required)
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Steve Anderson, Excavation Program Manager
+
+Last reviewed: October 1, 2024
+Next review: April 1, 2025
+================================================================================

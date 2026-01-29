@@ -1,0 +1,381 @@
+SAFECON CONSTRUCTION COMPANY
+CONFINED SPACE ENTRY PROGRAM
+Document No: CSE-001
+Revision: 3.0
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Confined spaces present serious hazards including atmospheric dangers, engulfment, and entrapment. This program establishes procedures for safe entry into permit-required confined spaces at SafeCon worksites.
+
+================================================================================
+2. DEFINITIONS
+================================================================================
+
+CONFINED SPACE
+A space that:
+1. Is large enough for a worker to enter and perform work
+2. Has limited means of entry/exit
+3. Is not designed for continuous occupancy
+
+PERMIT-REQUIRED CONFINED SPACE (PRCS)
+A confined space with one or more of these hazards:
+1. Hazardous atmosphere (toxic, flammable, oxygen-deficient/enriched)
+2. Material that could engulf the entrant
+3. Inwardly converging walls or floor
+4. Any other recognized serious hazard
+
+NON-PERMIT CONFINED SPACE
+A confined space that does not contain or have potential for hazards.
+
+================================================================================
+3. EXAMPLES AT CONSTRUCTION SITES
+================================================================================
+
+Common confined spaces at SafeCon sites:
+
+PERMIT-REQUIRED:
+- Manholes and utility vaults
+- Storage tanks
+- Sewers and drainage systems
+- Excavations > 1.2 m deep (if atmosphere hazard possible)
+- Tunnels
+- Boilers
+
+NON-PERMIT:
+- Attic spaces (if no atmospheric hazard)
+- Crawl spaces (if no atmospheric hazard)
+- Some equipment enclosures
+
+================================================================================
+4. ROLES AND RESPONSIBILITIES
+================================================================================
+
+4.1 Entry Supervisor
+
+Responsibilities:
+- Verify permit conditions and entry procedures
+- Authorize entry and sign permit
+- Terminate entry when required
+- Ensure rescue services available
+- Remove unauthorized persons
+
+Qualifications:
+- Completed confined space entry training
+- Authorized by site safety manager
+- Knowledge of atmospheric monitoring
+
+4.2 Authorized Entrant
+
+Responsibilities:
+- Know hazards and symptoms of exposure
+- Use equipment properly
+- Communicate with attendant
+- Alert attendant of warning signs
+- Exit immediately when ordered or when warning detected
+
+4.3 Attendant
+
+Responsibilities:
+- Know hazards and symptoms of exposure
+- Maintain count of entrants
+- Remain outside space at all times
+- Monitor activities inside and outside space
+- Order evacuation when necessary
+- Summon rescue when needed
+- Prevent unauthorized entry
+
+CRITICAL: Attendant must NEVER enter the space for rescue.
+
+================================================================================
+5. ATMOSPHERIC HAZARDS
+================================================================================
+
+5.1 Acceptable Entry Conditions
+
+OXYGEN: 19.5% - 23.5%
+FLAMMABLE GAS: < 10% of LEL
+CARBON MONOXIDE: < 25 ppm
+HYDROGEN SULFIDE: < 10 ppm
+
+5.2 Oxygen Hazards
+
+< 19.5% (Oxygen deficient):
+- Impaired judgment, rapid breathing
+- < 16%: Impaired coordination
+- < 10%: Loss of consciousness, death
+
+> 23.5% (Oxygen enriched):
+- Increased fire/explosion risk
+- Materials burn more readily
+
+5.3 Toxic Atmospheres
+
+Common toxic gases in construction:
+- Hydrogen sulfide (H2S) - sewers, manholes
+- Carbon monoxide (CO) - combustion, gasoline engines
+- Methane (CH4) - sewers, decomposition
+
+5.4 Flammable Atmospheres
+
+Entry prohibited if flammable gas > 10% LEL
+Evacuate immediately if flammable gas reaches 10% LEL
+
+================================================================================
+6. ATMOSPHERIC MONITORING
+================================================================================
+
+6.1 Monitoring Requirements
+
+BEFORE ENTRY:
+- Test atmosphere from outside space
+- Test at multiple levels (top, middle, bottom)
+- Document readings on permit
+
+DURING ENTRY:
+- Continuous monitoring required
+- Entrant wears personal monitor OR
+- Attendant monitors continuously from outside
+
+6.2 Monitoring Sequence
+
+Test in this order (gases stratify by weight):
+1. Oxygen (lightest - rises)
+2. Flammable gases (varies)
+3. Toxic gases (H2S heavier - sinks)
+
+6.3 Calibration
+
+Monitors must be:
+- Calibrated per manufacturer specifications
+- Bump tested before each day's use
+- Documented in equipment log
+
+================================================================================
+7. ENTRY PERMIT
+================================================================================
+
+7.1 Permit Contents
+
+Every PRCS entry permit must include:
+- Space location and purpose of entry
+- Date and authorized duration
+- Authorized entrants and attendants
+- Entry supervisor signature
+- Hazards of the space
+- Acceptable entry conditions
+- Atmospheric test results and times
+- Rescue and emergency services
+- Communication procedures
+- Equipment required
+- Hot work permit (if applicable)
+
+7.2 Permit Duration
+
+- Maximum 8 hours (one shift)
+- New permit required for each entry
+- Cancel permit when work complete or conditions change
+
+7.3 Permit Display
+
+- Posted at entry point during entry
+- Retained for minimum 1 year after entry
+
+================================================================================
+8. VENTILATION
+================================================================================
+
+8.1 When Required
+
+Ventilation required when:
+- Atmosphere is/could become hazardous
+- Welding or hot work performed inside
+- Engines operated inside or near opening
+
+8.2 Ventilation Methods
+
+NATURAL VENTILATION:
+- Acceptable only for non-permit spaces
+- Must have adequate air movement
+
+MECHANICAL VENTILATION:
+- Required for permit spaces
+- Supply fresh air at minimum 20 air changes per hour
+- Position to sweep contaminants from entrant breathing zone
+
+8.3 Duct Placement
+
+For heavier-than-air contaminants (most):
+- Supply air at top
+- Place duct at lowest point
+
+For lighter-than-air contaminants:
+- Supply air at bottom
+- Exhaust from top
+
+================================================================================
+9. ENTRY PROCEDURES
+================================================================================
+
+9.1 Pre-Entry
+
+1. Identify space and potential hazards
+2. Complete entry permit
+3. Isolate hazardous energy (lockout/tagout)
+4. Isolate piping (blank or disconnect)
+5. Purge/ventilate space
+6. Test atmosphere
+7. Verify rescue capability
+8. Brief all entry team members
+
+9.2 During Entry
+
+1. Maintain continuous communication
+2. Monitor atmosphere continuously
+3. Attendant tracks all entrants
+4. Stop work if conditions change
+
+9.3 Emergency Evacuation
+
+Evacuate immediately when:
+- Atmospheric alarm activates
+- Attendant orders evacuation
+- Entrant detects symptoms of exposure
+- Any uncontrolled hazard detected
+
+================================================================================
+10. RESCUE PROCEDURES
+================================================================================
+
+10.1 Rescue Options
+
+OPTION 1: Non-Entry Rescue (Preferred)
+- Retrieval system with mechanical device
+- Chest or full-body harness with retrieval line
+- Attendant can retrieve without entering
+
+OPTION 2: Entry Rescue
+- Trained rescue team (on-site or off-site)
+- Must have atmospheric monitoring
+- Must have PPE for all hazards
+
+10.2 Retrieval Systems
+
+Required when:
+- Vertical entry > 1.5 meters deep
+- Space configuration allows effective retrieval
+
+Components:
+- Full body harness with chest attachment
+- Retrieval line
+- Mechanical lifting device or fixed point
+
+10.3 Rescue Response Time
+
+- On-site rescue team: Immediate response
+- Off-site rescue: Maximum 10-minute response time
+- Must verify response time before entry
+
+================================================================================
+11. SPECIAL SITUATIONS
+================================================================================
+
+11.1 Hot Work in Confined Spaces
+
+Additional requirements:
+- Separate hot work permit required
+- Atmosphere tested for flammables before AND during
+- Fire watch established
+- Fire extinguisher at entry
+- Ventilation to remove fumes
+- Welding equipment removed during breaks
+
+11.2 Excavations as Confined Spaces
+
+Excavations may become permit spaces when:
+- Depth > 1.2 meters AND
+- Potential for atmospheric hazard (gas lines, contamination)
+
+Test atmosphere before entry if:
+- Near landfill or contaminated soil
+- Near gas or sewer lines
+- Standing water present
+- History of contamination
+
+================================================================================
+12. TRAINING REQUIREMENTS
+================================================================================
+
+12.1 Authorized Entrants
+
+Training includes:
+- Hazard recognition
+- Atmospheric monitoring
+- PPE selection and use
+- Communication procedures
+- Emergency procedures
+
+12.2 Attendants
+
+Training includes:
+- All entrant training PLUS
+- Duties of attendants
+- How to summon rescue
+- When to order evacuation
+- Non-entry rescue procedures
+
+12.3 Entry Supervisors
+
+Training includes:
+- All attendant training PLUS
+- Permit completion
+- Verifying entry conditions
+- Terminating entry
+
+12.4 Rescue Team
+
+Training includes:
+- All supervisor training PLUS
+- Entry rescue techniques
+- First aid/CPR
+- Use of rescue equipment
+- Victim removal techniques
+
+Annual refresher required for all roles.
+
+================================================================================
+13. CONTRACTOR COORDINATION
+================================================================================
+
+When contractors perform confined space entry:
+
+SafeCon will:
+- Inform contractor of permit spaces and hazards
+- Coordinate entry operations
+- Debrief contractor after entry
+
+Contractors must:
+- Follow this program OR equivalent
+- Provide SafeCon their entry procedures
+- Inform SafeCon of hazards created
+
+================================================================================
+14. DOCUMENTATION
+================================================================================
+
+Maintain records of:
+- Entry permits (1 year minimum)
+- Training records
+- Monitoring equipment calibration
+- Annual program review
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Robert Kim, Confined Space Program Manager
+
+Last reviewed: September 15, 2024
+Next review: March 15, 2025
+================================================================================

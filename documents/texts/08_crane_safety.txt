@@ -1,0 +1,412 @@
+SAFECON CONSTRUCTION COMPANY
+CRANE AND RIGGING SAFETY
+Document No: CR-001
+Revision: 3.1
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Crane operations involve significant hazards including struck-by, electrocution, and crushing. This program establishes requirements for safe crane and rigging operations at SafeCon worksites.
+
+================================================================================
+2. SCOPE
+================================================================================
+
+This program covers:
+- Mobile cranes (crawler, truck-mounted, rough terrain)
+- Tower cranes
+- Overhead and gantry cranes
+- Rigging equipment and practices
+- Hoisting personnel platforms (when permitted)
+
+================================================================================
+3. OPERATOR QUALIFICATIONS
+================================================================================
+
+3.1 Certification
+
+All crane operators must have:
+- NCCCO, CIC, NCCER, or equivalent certification
+- Certification for specific crane type and capacity
+- Current medical evaluation
+
+3.2 Documentation
+
+Operator must have on site:
+- Certification card
+- Medical certificate
+- Training records for specific crane model
+
+3.3 Evaluation
+
+Before operating SafeCon cranes:
+- Competency evaluation by qualified person
+- Documented familiarization with specific crane
+- Understanding of site-specific hazards
+
+================================================================================
+4. CRANE INSPECTIONS
+================================================================================
+
+4.1 Pre-Operational (Daily)
+
+Before each shift, operator inspects:
+- Control mechanisms
+- Safety devices and instrumentation
+- Hooks (cracks, deformation, latch operation)
+- Wire rope (damage, proper spooling)
+- Hydraulic systems (leaks, hose condition)
+- Tires/tracks
+- Outriggers/stabilizers
+- Structural components
+
+Document in daily inspection log.
+
+4.2 Monthly Inspections
+
+Competent person inspects:
+- All items from daily inspection PLUS
+- Operational and functional testing
+- Fire extinguisher
+- Capacity chart legibility
+- Anti-two block device function
+
+4.3 Annual Inspections
+
+Qualified inspector examines:
+- Complete crane per manufacturer specifications
+- Load testing if required
+- Documentation of all findings
+
+4.4 Deficiency Corrections
+
+Critical deficiencies (brake failure, structural damage): IMMEDIATE removal from service
+Non-critical deficiencies: Correct before continued operation
+
+================================================================================
+5. LOAD CHARTS AND CAPACITY
+================================================================================
+
+5.1 Load Chart Requirements
+
+Load chart must be:
+- In operator cab at all times
+- Legible and complete
+- Specific to crane configuration
+
+5.2 Determining Capacity
+
+Capacity depends on:
+- Boom length
+- Operating radius
+- Quadrant of operation
+- Ground conditions
+- Counterweight configuration
+
+NEVER exceed 85% of rated capacity without lift plan review.
+
+5.3 Load Weight Determination
+
+Methods:
+- Weigh scale
+- Shipping documentation
+- Calculated from drawings/specifications
+- Load cells
+
+If weight unknown: DO NOT LIFT
+
+================================================================================
+6. LIFT PLANNING
+================================================================================
+
+6.1 Standard Lifts
+
+For routine lifts < 75% capacity:
+- Operator determines load weight
+- Verifies capacity for configuration
+- Inspects rigging
+- Confirms landing zone clear
+
+6.2 Critical Lifts
+
+Critical lift planning required when:
+- Load > 75% of rated capacity
+- Lifting over occupied spaces
+- Multiple cranes lifting one load
+- Lifting personnel
+- Proximity to power lines
+- Limited ground bearing capacity
+
+6.3 Critical Lift Plan Contents
+
+- Load description and weight
+- Crane configuration and capacity
+- Rigging plan
+- Ground conditions
+- Weather restrictions
+- Roles and responsibilities
+- Communication procedures
+- Emergency procedures
+
+Reviewed and signed by:
+- Lift director
+- Crane operator
+- Site supervisor
+- Safety representative
+
+================================================================================
+7. POWER LINE SAFETY
+================================================================================
+
+7.1 Pre-Planning
+
+Before crane operations near power lines:
+- Identify all power lines in work area
+- Determine voltage (contact utility if unknown)
+- Establish clearance zones
+
+7.2 Minimum Clearance Distances
+
+Voltage (kV)          | Minimum Distance
+----------------------|------------------
+Up to 50             | 3.0 m (10 feet)
+Over 50 to 200       | 4.6 m (15 feet)
+Over 200 to 350      | 6.1 m (20 feet)
+Over 350 to 500      | 7.6 m (25 feet)
+Over 500 to 750      | 10.7 m (35 feet)
+Over 750 to 1000     | 13.7 m (45 feet)
+
+7.3 Encroachment Prevention
+
+When cranes operate near lines:
+- Dedicated spotter required
+- Warning lines at approach distance
+- Operator briefed on boundaries
+- Consider de-energizing lines (contact utility)
+
+7.4 Elevated Warning
+
+Required warnings when clearance reduced:
+- 6 meters: Planning meeting required
+- 3 meters: Dedicated spotter AND barriers
+
+================================================================================
+8. RIGGING PRACTICES
+================================================================================
+
+8.1 Qualified Rigger
+
+Rigging performed only by qualified riggers who:
+- Understand rigging principles
+- Can select appropriate equipment
+- Can direct hoisting operations
+- Can inspect rigging equipment
+
+8.2 Sling Selection
+
+Select slings based on:
+- Load weight
+- Load dimensions and center of gravity
+- Sling angles (never < 30 degrees from horizontal)
+- Environmental conditions (temperature, chemicals)
+- Rated capacity (with appropriate safety factor)
+
+8.3 Sling Angle Reduction
+
+Angle from Horizontal | Capacity Reduction
+---------------------|-------------------
+90° (vertical)       | 100% of rated
+60°                  | 87% of rated
+45°                  | 71% of rated
+30°                  | 50% of rated
+< 30°                | NOT PERMITTED
+
+8.4 Sling Inspection
+
+Before each use:
+- Wire rope: Broken wires, kinks, crushing, corrosion
+- Synthetic: Cuts, burns, melting, UV damage
+- Chain: Stretch, cracks, wear, deformation
+- Hardware: Cracks, deformation, proper operation
+
+Remove from service immediately if defects found.
+
+================================================================================
+9. WIRE ROPE INSPECTION
+================================================================================
+
+9.1 Removal Criteria
+
+Remove from service if:
+- 6 randomly distributed broken wires in one rope lay
+- 3 broken wires in one strand in one rope lay
+- 10% reduction in diameter
+- Kinking, crushing, bird-caging
+- Heat damage or electric arc damage
+- Core protrusion
+- Corrosion
+
+9.2 Inspection Documentation
+
+Document wire rope inspections:
+- Date and inspector
+- Rope identification
+- Condition and measurements
+- Action taken
+
+================================================================================
+10. SIGNAL PERSONS
+================================================================================
+
+10.1 When Required
+
+Signal person required when:
+- Operator cannot see load landing area
+- Operator cannot see load travel path
+- Site conditions require coordination
+
+10.2 Qualifications
+
+Signal persons must be:
+- Qualified through training OR
+- Third-party certified (NCCCO, CIC, etc.)
+
+10.3 Standard Hand Signals
+
+HOIST: Arm vertical, finger pointing up, rotate hand
+LOWER: Arm extended down, finger pointing down, rotate hand
+SWING: Arm extended, point in direction of swing
+STOP: Arm extended palm down, move horizontally
+EMERGENCY STOP: Both arms extended palm down, move horizontally
+
+Communication must be established before lift begins.
+
+================================================================================
+11. OPERATING PRACTICES
+================================================================================
+
+11.1 Prohibited Actions
+
+NEVER:
+- Operate crane if any safety device not functioning
+- Exceed rated load capacity
+- Lift load over workers
+- Drag loads sideways
+- Use crane for personnel hoisting without platform
+- Leave load suspended unattended
+- Operate in wind > manufacturer's limit
+
+11.2 Required Practices
+
+ALWAYS:
+- Level crane before operating (within 1%)
+- Fully extend outriggers on solid ground
+- Keep load as close to ground as practical
+- Use tag lines for load control
+- Warn workers before swinging
+- Maintain minimum 2 wraps on drum
+
+11.3 Wind Restrictions
+
+Stop operations when:
+- Sustained winds > 30 mph (most cranes)
+- Per manufacturer specifications
+- Load acts as sail
+- Operator judgment deems unsafe
+
+================================================================================
+12. GROUND CONDITIONS
+================================================================================
+
+12.1 Assessment
+
+Before crane setup:
+- Evaluate ground conditions
+- Identify underground utilities/voids
+- Determine soil bearing capacity
+- Check for slopes
+
+12.2 Outrigger/Stabilizer Setup
+
+- Fully extend unless manufacturer allows partial
+- Use blocking/mats to distribute load
+- Blocking must support full outrigger load
+- Verify level (within 1%)
+
+12.3 Blocking Requirements
+
+Mat/cribbing must:
+- Support predicted ground bearing pressure
+- Be structurally adequate
+- Be properly positioned
+- Be level
+
+================================================================================
+13. ASSEMBLY/DISASSEMBLY
+================================================================================
+
+13.1 Supervision
+
+A/D operations supervised by:
+- Assembly/disassembly director
+- Qualified per OSHA requirements
+- Authority to stop operations
+
+13.2 Requirements
+
+- Follow manufacturer procedures
+- A/D director must address hazards
+- Crew must understand procedures
+- Tag lines used for controlling components
+
+================================================================================
+14. PERSONNEL HOISTING
+================================================================================
+
+14.1 When Permitted
+
+Personnel hoisting by crane only when:
+- No safer means of access possible
+- Conventional methods more hazardous
+- Personnel platform meets OSHA requirements
+
+14.2 Platform Requirements
+
+- Rated for intended load
+- Guardrails 1.0-1.1 m high
+- Grab rails inside
+- Positive locking gate
+- Overhead protection
+- 4:1 safety factor
+
+14.3 Operating Restrictions
+
+- Load (platform + personnel + tools) ≤ 50% crane capacity
+- Slow, controlled movements
+- No sudden stops
+- Communication maintained continuously
+
+================================================================================
+15. DOCUMENTATION
+================================================================================
+
+Required records:
+- Operator certifications
+- Daily inspection logs
+- Monthly inspection reports
+- Annual inspection certificates
+- Critical lift plans
+- Incident reports
+
+Retain for minimum 3 years.
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Tom Richardson, Crane Program Manager
+
+Last reviewed: August 15, 2024
+Next review: February 15, 2025
+================================================================================

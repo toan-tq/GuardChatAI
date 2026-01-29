@@ -1,0 +1,410 @@
+SAFECON CONSTRUCTION COMPANY
+INCIDENT REPORTING AND INVESTIGATION
+Document No: IR-001
+Revision: 2.6
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Effective incident reporting and investigation prevents recurrence by identifying root causes and implementing corrective actions. This program establishes requirements for reporting and investigating incidents at SafeCon worksites.
+
+================================================================================
+2. DEFINITIONS
+================================================================================
+
+INCIDENT
+Any unplanned event that resulted in or could have resulted in injury, illness, damage, or loss.
+
+NEAR MISS
+An incident with potential for injury or damage that did not occur.
+
+FIRST AID CASE
+Injury requiring only minor treatment (bandage, ice, etc.) with no lost time.
+
+RECORDABLE INJURY
+Injury requiring medical treatment beyond first aid, work restrictions, or lost time.
+
+LOST TIME INJURY
+Injury resulting in days away from work.
+
+FATALITY
+Death resulting from work-related injury or illness.
+
+================================================================================
+3. REPORTING REQUIREMENTS
+================================================================================
+
+3.1 Immediate Notification
+
+IMMEDIATELY notify supervisor of:
+- All injuries (no matter how minor)
+- All illnesses related to work
+- Near misses
+- Property damage
+- Environmental releases
+
+3.2 Notification Timelines
+
+Event Type              | Notify Supervisor | Notify Safety Dept
+------------------------|-------------------|-------------------
+Fatality                | IMMEDIATELY       | IMMEDIATELY
+Hospitalization         | IMMEDIATELY       | Within 1 hour
+Amputation              | IMMEDIATELY       | Within 1 hour
+Loss of eye             | IMMEDIATELY       | Within 1 hour
+Recordable injury       | IMMEDIATELY       | Within 4 hours
+First aid case          | IMMEDIATELY       | Within 24 hours
+Near miss               | IMMEDIATELY       | Within 24 hours
+Property damage > $1000 | IMMEDIATELY       | Within 4 hours
+
+3.3 OSHA Reporting
+
+SafeCon reports to OSHA:
+- Fatality: Within 8 hours
+- Hospitalization, amputation, eye loss: Within 24 hours
+
+================================================================================
+4. INCIDENT CLASSIFICATION
+================================================================================
+
+4.1 Severity Classification
+
+CLASS 1 - CRITICAL
+- Fatality
+- Permanent disability
+- Multiple hospitalizations
+- Major environmental release
+
+CLASS 2 - SERIOUS
+- Hospitalization
+- Lost time injury > 3 days
+- Significant property damage (> $50,000)
+
+CLASS 3 - MODERATE
+- Recordable injury (medical treatment)
+- Lost time injury 1-3 days
+- Property damage $10,000-$50,000
+
+CLASS 4 - MINOR
+- First aid only
+- No lost time
+- Property damage < $10,000
+
+CLASS 5 - NEAR MISS
+- No injury or damage
+- Potential for serious outcome
+
+3.2 Potential Severity
+
+Also classify by POTENTIAL severity:
+- What COULD have happened?
+- High-potential near misses treated as serious incidents
+
+================================================================================
+5. INITIAL RESPONSE
+================================================================================
+
+5.1 Secure the Scene
+
+1. Ensure safety of personnel
+2. Provide first aid/emergency response
+3. Prevent further injury or damage
+4. Preserve evidence
+5. Control access to area
+
+5.2 Evidence Preservation
+
+- Do not disturb scene unless safety requires
+- Take photographs before cleanup
+- Secure tools, equipment, materials
+- Mark positions of people/equipment
+- Protect from weather if needed
+
+5.3 Witness Identification
+
+- Identify all witnesses
+- Record names and contact information
+- Separate witnesses (prevent discussion)
+- Interview as soon as practical
+
+================================================================================
+6. INVESTIGATION PROCESS
+================================================================================
+
+6.1 Investigation Team
+
+CLASS 1 incidents:
+- Corporate Safety Director
+- Site Manager
+- Supervisor
+- Employee representative
+- Subject matter experts as needed
+
+CLASS 2-3 incidents:
+- Site Safety Manager
+- Supervisor
+- Employee representative
+
+CLASS 4-5 incidents:
+- Supervisor
+- Safety representative
+
+6.2 Investigation Timeline
+
+CLASS 1: Investigation begins immediately, completed within 7 days
+CLASS 2: Investigation begins within 24 hours, completed within 14 days
+CLASS 3: Investigation begins within 48 hours, completed within 21 days
+CLASS 4-5: Investigation begins within 7 days, completed within 30 days
+
+6.3 Investigation Steps
+
+STEP 1: Gather information
+- Review scene
+- Interview witnesses
+- Collect documents (procedures, training records, equipment records)
+- Review similar past incidents
+
+STEP 2: Analyze information
+- Establish sequence of events
+- Identify causal factors
+- Determine root causes
+
+STEP 3: Develop corrective actions
+- Address root causes
+- Assign responsibility
+- Set deadlines
+
+STEP 4: Implement and verify
+- Complete corrective actions
+- Verify effectiveness
+- Update procedures if needed
+
+STEP 5: Document and communicate
+- Complete investigation report
+- Share lessons learned
+
+================================================================================
+7. ROOT CAUSE ANALYSIS
+================================================================================
+
+7.1 Causal Factor Categories
+
+IMMEDIATE CAUSES (Direct):
+- Unsafe acts
+- Unsafe conditions
+
+CONTRIBUTING CAUSES (Underlying):
+- Personal factors
+- Job factors
+
+ROOT CAUSES (System):
+- Management system failures
+- Organizational factors
+
+7.2 Common Root Causes
+
+MANAGEMENT SYSTEMS:
+- Inadequate procedures
+- Insufficient training
+- Poor hazard recognition
+- Inadequate supervision
+- Resource constraints
+- Communication failures
+
+ORGANIZATIONAL FACTORS:
+- Production pressure
+- Inadequate staffing
+- Poor safety culture
+- Unclear accountability
+
+7.3 Analysis Tools
+
+5 WHYS:
+Ask "Why?" repeatedly until root cause identified.
+Example:
+- Why did worker fall? → Ladder slipped
+- Why did ladder slip? → Not secured
+- Why not secured? → No one checked
+- Why no check? → No inspection procedure
+- Why no procedure? → Not trained on requirement (ROOT CAUSE)
+
+FISHBONE DIAGRAM:
+Categorize causes: People, Equipment, Environment, Procedures, Management
+
+================================================================================
+8. CORRECTIVE ACTIONS
+================================================================================
+
+8.1 Hierarchy of Controls
+
+Priority order for corrective actions:
+1. ELIMINATION - Remove hazard completely
+2. SUBSTITUTION - Replace with less hazardous
+3. ENGINEERING - Isolate people from hazard
+4. ADMINISTRATIVE - Change work practices
+5. PPE - Personal protective equipment (last resort)
+
+8.2 Corrective Action Requirements
+
+Each corrective action must have:
+- Specific description
+- Responsible person
+- Target completion date
+- Verification method
+
+8.3 Tracking
+
+All corrective actions tracked in safety management system:
+- Open items reviewed weekly
+- Overdue items escalated
+- Completed items verified
+
+================================================================================
+9. DOCUMENTATION
+================================================================================
+
+9.1 Required Documentation
+
+All incidents:
+- Incident report form
+- Witness statements
+- Photographs
+- Investigation report (Class 1-3)
+
+Recordable injuries:
+- OSHA 301 form (or equivalent)
+- OSHA 300 log entry
+
+9.2 Report Contents
+
+Investigation report includes:
+- Incident description
+- Date, time, location
+- Persons involved
+- Injuries/damage
+- Immediate causes
+- Root causes
+- Corrective actions
+- Supporting documents
+
+9.3 Record Retention
+
+- OSHA 300 log: 5 years
+- Incident reports: 5 years minimum
+- Investigation documents: 5 years minimum
+- Class 1 incidents: Permanent retention
+
+================================================================================
+10. LESSONS LEARNED
+================================================================================
+
+10.1 Communication
+
+Share lessons learned through:
+- Safety alerts (immediate for serious incidents)
+- Toolbox talks
+- Safety meetings
+- Training updates
+- Newsletter/bulletin boards
+
+10.2 Safety Alerts
+
+Issued within 24 hours for Class 1-2 incidents:
+- Brief description of incident
+- Key lessons
+- Immediate precautions required
+- Distributed to all sites
+
+================================================================================
+11. NEAR MISS REPORTING
+================================================================================
+
+11.1 Importance
+
+Near misses are FREE lessons:
+- Same root causes as incidents
+- Opportunity to prevent injuries
+- Indicator of risk areas
+
+11.2 Encouraging Reports
+
+SafeCon promotes near miss reporting through:
+- No-blame reporting policy
+- Anonymous reporting option
+- Recognition for quality reports
+- Goal of 5 near miss reports per site per month
+
+11.3 Near Miss Response
+
+- Acknowledge report within 24 hours
+- Investigate high-potential near misses same as incidents
+- Track and trend all near misses
+- Share lessons learned
+
+================================================================================
+12. METRICS AND TRENDING
+================================================================================
+
+12.1 Safety Metrics
+
+Tracked monthly:
+- Total Recordable Incident Rate (TRIR)
+- Lost Time Injury Frequency Rate (LTIFR)
+- Days Away, Restricted, or Transferred (DART)
+- Near miss reporting rate
+- Corrective action completion rate
+
+12.2 Trending Analysis
+
+Quarterly review of:
+- Incident types
+- Body parts affected
+- Root cause categories
+- Work activities
+- Time of day/week
+
+Identify patterns for targeted prevention.
+
+================================================================================
+13. TRAINING
+================================================================================
+
+All employees:
+- How to report incidents
+- Importance of near miss reporting
+- Emergency response
+
+Supervisors:
+- Initial response procedures
+- Evidence preservation
+- Basic investigation techniques
+
+Investigation team members:
+- Root cause analysis
+- Interview techniques
+- Report writing
+- Corrective action development
+
+================================================================================
+14. FORMS AND CONTACTS
+================================================================================
+
+Forms available on company intranet:
+- Incident Report Form (IR-001-A)
+- Witness Statement Form (IR-001-B)
+- Investigation Report Template (IR-001-C)
+- Corrective Action Tracking Form (IR-001-D)
+
+24-Hour Safety Hotline: (555) 999-0000
+Corporate Safety Director: John Martinez (555) 123-4567
+Workers Compensation: (555) 123-4580
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+HR Director: Patricia Garcia
+
+Last reviewed: November 1, 2024
+Next review: May 1, 2025
+================================================================================

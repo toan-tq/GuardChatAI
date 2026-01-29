@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuardChat AI - Admin Panel</title>
+    <style>
+        /* Use same theme as chat.html */
+        :root {
+            --bg-main: #f5f7fa;
+            --bg-container: #ffffff;
+            --bg-header: #f8f9fa;
+            --text-primary: #1a1a1a;
+            --text-secondary: #666666;
+            --border-color: #e0e0e0;
+            --accent-color: #14b8a6;
+            --success-color: #4caf50;
+            --warning-color: #ff9800;
+            --error-color: #14b8a6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--bg-main);
+            color: var(--text-primary);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: var(--bg-container);
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .stat-card {
+            background: var(--bg-header);
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .stat-value {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-top: 5px;
+        }
+
+        .upload-form {
+            display: flex;
+            gap: 10px;
+            align-items: flex-end;
+            flex-wrap: wrap;
+        }
+
+        .form-group {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        input[type="file"] {
+            width: 100%;
+            padding: 8px;
+            border: 2px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid var(--border-color);
+            border-radius: 6px;
+            font-size: 14px;
+            background: var(--bg-container);
+            color: var(--text-primary);
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #0d9488;
+        }
+
+        .btn-secondary {
+            background: var(--text-secondary);
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #555;
+        }
+
+        .btn-danger {
+            background: var(--error-color);
+            color: white;
+            padding: 6px 12px;
+            font-size: 12px;
+        }
+
+        .btn-danger:hover {
+            background: #0d9488;
+        }
+
+        .file-list {
+            background: var(--bg-header);
+            border-radius: 8px;
+            padding: 15px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .file-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+            background: white;
+            margin-bottom: 8px;
+            border-radius: 6px;
+        }
+
+        .file-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .file-info {
+            flex: 1;
+        }
+
+        .file-name {
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .file-meta {
+            font-size: 12px;
+            color: var(--text-secondary);
+            margin-top: 4px;
+        }
+
+        .file-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .message {
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .message.success {
+            background: rgba(76, 175, 80, 0.1);
+            color: var(--success-color);
+            border: 1px solid var(--success-color);
+        }
+
+        .message.error {
+            background: rgba(244, 67, 54, 0.1);
+            color: var(--error-color);
+            border: 1px solid var(--error-color);
+        }
+
+        .message.info {
+            background: rgba(33, 150, 243, 0.1);
+            color: #2196f3;
+            border: 1px solid #2196f3;
+        }
+
+        .loading {
+            text-align: center;
+            color: var(--text-secondary);
+            padding: 20px;
+        }
+
+        .empty-state {
+            text-align: center;
+            color: var(--text-secondary);
+            padding: 40px 20px;
+        }
+
+        .tab-container {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .tab {
+            padding: 10px 20px;
+            border: 2px solid var(--border-color);
+            background: var(--bg-container);
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .tab.active {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+            background: rgba(233, 69, 96, 0.05);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛡️ GuardChat AI - Admin Panel</h1>
+        <p class="subtitle">Manage documents and reindex knowledge base</p>
+
+        <div id="message"></div>
+
+        <!-- Stats Section -->
+        <div class="section">
+            <h2 class="section-title">📊 Statistics</h2>
+            <div class="stats" id="stats">
+                <div class="stat-card">
+                    <div class="stat-value" id="totalDocs">-</div>
+                    <div class="stat-label">Total Documents</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="totalChunks">-</div>
+                    <div class="stat-label">Indexed Chunks</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="totalPdfs">-</div>
+                    <div class="stat-label">PDF Files</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="totalTexts">-</div>
+                    <div class="stat-label">Text Files</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="totalImages">-</div>
+                    <div class="stat-label">Image Files</div>
+                </div>
+            </div>
+            <button class="btn-secondary" onclick="reindexAll()">🔄 Reindex All Documents</button>
+        </div>
+
+        <!-- Upload Section -->
+        <div class="section">
+            <h2 class="section-title">📤 Upload Document</h2>
+            <form class="upload-form" onsubmit="uploadFile(event)" style="display: block;">
+                <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 15px;">
+                    <div class="form-group">
+                        <label>File Type:</label>
+                        <select id="fileType" onchange="toggleVisionPrompt()">
+                            <option value="pdf">PDF Document</option>
+                            <option value="text">Text File</option>
+                            <option value="image">Image (JPG, PNG, etc.)</option>
+                        </select>
+                    </div>
+                    <div class="form-group" style="flex: 2;">
+                        <label>Choose File:</label>
+                        <input type="file" id="fileInput" required>
+                    </div>
+                </div>
+
+                <!-- Vision Prompt Section (only for images) -->
+                <div id="visionPromptSection" style="display: none; margin-bottom: 15px;">
+                    <label style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                        <input type="checkbox" id="useCustomPrompt" onchange="togglePromptTextarea()">
+                        <span>Use custom vision prompt (optional)</span>
+                    </label>
+                    <textarea
+                        id="visionPrompt"
+                        style="display: none; width: 100%; min-height: 80px; padding: 10px; border: 2px solid var(--border-color); border-radius: 6px; font-size: 14px; font-family: inherit; resize: vertical;"
+                        placeholder="Enter custom prompt for image analysis, e.g., 'Describe the PPE equipment worn by workers' or 'List all safety signs visible in this image'"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary">Upload & Index</button>
+            </form>
+        </div>
+
+        <!-- Files Section -->
+        <div class="section">
+            <h2 class="section-title">📁 Manage Documents</h2>
+
+            <div class="tab-container">
+                <div class="tab active" onclick="switchTab('pdfs')">PDF Files</div>
+                <div class="tab" onclick="switchTab('texts')">Text Files</div>
+                <div class="tab" onclick="switchTab('images')">Images</div>
+            </div>
+
+            <div id="pdfsContent" class="tab-content active">
+                <div class="file-list" id="pdfsList">
+                    <div class="loading">Loading PDF files...</div>
+                </div>
+            </div>
+
+            <div id="textsContent" class="tab-content">
+                <div class="file-list" id="textsList">
+                    <div class="loading">Loading text files...</div>
+                </div>
+            </div>
+
+            <div id="imagesContent" class="tab-content">
+                <div class="file-list" id="imagesList">
+                    <div class="loading">Loading images...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Show message
+        function showMessage(text, type = 'info') {
+            const msgDiv = document.getElementById('message');
+            msgDiv.className = `message ${type}`;
+            msgDiv.textContent = text;
+            msgDiv.style.display = 'block';
+
+            if (type !== 'error') {
+                setTimeout(() => {
+                    msgDiv.style.display = 'none';
+                }, 5000);
+            }
+        }
+
+        // Make authenticated API call
+        async function apiCall(url, options = {}) {
+            const response = await fetch(url, {
+                ...options,
+                credentials: 'include'  // Include credentials for Basic Auth
+            });
+
+            if (response.status === 401) {
+                showMessage('Authentication failed. Please refresh and login again.', 'error');
+                throw new Error('Unauthorized');
+            }
+
+            return response;
+        }
+
+        // Load stats
+        async function loadStats() {
+            try {
+                const response = await apiCall('/api/admin/stats');
+                const data = await response.json();
+
+                document.getElementById('totalDocs').textContent = data.total_documents;
+                document.getElementById('totalChunks').textContent = data.total_chunks;
+
+                const pdfs = data.documents.filter(d => d.file_type === 'pdf').length;
+                const texts = data.documents.filter(d => d.file_type === 'text').length;
+                const images = data.documents.filter(d => d.file_type === 'image').length;
+
+                document.getElementById('totalPdfs').textContent = pdfs;
+                document.getElementById('totalTexts').textContent = texts;
+                document.getElementById('totalImages').textContent = images;
+            } catch (error) {
+                console.error('Failed to load stats:', error);
+            }
+        }
+
+        // Load files
+        async function loadFiles() {
+            try {
+                const response = await apiCall('/api/admin/files');
+                const data = await response.json();
+
+                // Render PDFs
+                const pdfsList = document.getElementById('pdfsList');
+                if (data.pdfs.length === 0) {
+                    pdfsList.innerHTML = '<div class="empty-state">No PDF files</div>';
+                } else {
+                    pdfsList.innerHTML = data.pdfs.map(file => `
+                        <div class="file-item">
+                            <div class="file-info">
+                                <div class="file-name">📄 ${file.name}</div>
+                                <div class="file-meta">${formatFileSize(file.size)} • ${formatDate(file.modified)}</div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn-danger" onclick="deleteFile('pdf', '${file.name}')">Delete</button>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+
+                // Render Texts
+                const textsList = document.getElementById('textsList');
+                if (data.texts.length === 0) {
+                    textsList.innerHTML = '<div class="empty-state">No text files</div>';
+                } else {
+                    textsList.innerHTML = data.texts.map(file => `
+                        <div class="file-item">
+                            <div class="file-info">
+                                <div class="file-name">📝 ${file.name}</div>
+                                <div class="file-meta">${formatFileSize(file.size)} • ${formatDate(file.modified)}</div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn-danger" onclick="deleteFile('text', '${file.name}')">Delete</button>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+
+                // Render Images
+                const imagesList = document.getElementById('imagesList');
+                if (data.images.length === 0) {
+                    imagesList.innerHTML = '<div class="empty-state">No image files</div>';
+                } else {
+                    imagesList.innerHTML = data.images.map(file => `
+                        <div class="file-item">
+                            <div class="file-info">
+                                <div class="file-name">🖼️ ${file.name}</div>
+                                <div class="file-meta">${formatFileSize(file.size)} • ${formatDate(file.modified)}</div>
+                            </div>
+                            <div class="file-actions">
+                                <button class="btn-danger" onclick="deleteFile('image', '${file.name}')">Delete</button>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+
+            } catch (error) {
+                console.error('Failed to load files:', error);
+                showMessage('Failed to load files', 'error');
+            }
+        }
+
+        // Toggle vision prompt section visibility
+        function toggleVisionPrompt() {
+            const fileType = document.getElementById('fileType').value;
+            const visionPromptSection = document.getElementById('visionPromptSection');
+
+            if (fileType === 'image') {
+                visionPromptSection.style.display = 'block';
+            } else {
+                visionPromptSection.style.display = 'none';
+                // Reset checkbox and textarea
+                document.getElementById('useCustomPrompt').checked = false;
+                document.getElementById('visionPrompt').style.display = 'none';
+            }
+        }
+
+        // Toggle textarea visibility
+        function togglePromptTextarea() {
+            const checkbox = document.getElementById('useCustomPrompt');
+            const textarea = document.getElementById('visionPrompt');
+            textarea.style.display = checkbox.checked ? 'block' : 'none';
+        }
+
+        // Upload file
+        async function uploadFile(event) {
+            event.preventDefault();
+
+            const fileInput = document.getElementById('fileInput');
+            const fileType = document.getElementById('fileType').value;
+            const file = fileInput.files[0];
+
+            if (!file) {
+                showMessage('Please select a file', 'error');
+                return;
+            }
+
+            showMessage('Uploading...', 'info');
+
+            try {
+                const formData = new FormData();
+                formData.append('file', file);
+                formData.append('file_type', fileType);
+
+                // Add vision prompt if it's an image and custom prompt is enabled
+                if (fileType === 'image') {
+                    const useCustom = document.getElementById('useCustomPrompt').checked;
+                    if (useCustom) {
+                        const visionPrompt = document.getElementById('visionPrompt').value.trim();
+                        if (visionPrompt) {
+                            formData.append('vision_prompt', visionPrompt);
+                        }
+                    }
+                }
+
+                const response = await apiCall(`/api/admin/upload`, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {} // Let browser set Content-Type with boundary
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    showMessage(`${data.message}`, 'success');
+                    fileInput.value = '';
+                    // Reset vision prompt fields
+                    document.getElementById('useCustomPrompt').checked = false;
+                    document.getElementById('visionPrompt').value = '';
+                    document.getElementById('visionPrompt').style.display = 'none';
+                    loadFiles();
+                    loadStats();
+                } else {
+                    showMessage(data.detail || 'Upload failed', 'error');
+                }
+            } catch (error) {
+                showMessage('Upload failed: ' + error.message, 'error');
+            }
+        }
+
+        // Delete file
+        async function deleteFile(fileType, filename) {
+            if (!confirm(`Delete ${filename}?`)) return;
+
+            showMessage('Deleting...', 'info');
+
+            try {
+                const response = await apiCall(`/api/admin/files/${fileType}/${encodeURIComponent(filename)}`, {
+                    method: 'DELETE'
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    showMessage(data.message, 'success');
+                    loadFiles();
+                } else {
+                    showMessage(data.detail || 'Delete failed', 'error');
+                }
+            } catch (error) {
+                showMessage('Delete failed: ' + error.message, 'error');
+            }
+        }
+
+        // Reindex all
+        async function reindexAll() {
+            if (!confirm('This will rebuild the entire search index. Continue?')) return;
+
+            showMessage('Reindexing... This may take a few minutes.', 'info');
+
+            try {
+                const response = await apiCall('/api/admin/reindex', {
+                    method: 'POST'
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    const stats = data.stats;
+                    showMessage(`Reindex complete! ${stats.pdf_chunks + stats.text_chunks} chunks indexed.`, 'success');
+                    loadStats();
+                } else {
+                    showMessage(data.detail || 'Reindex failed', 'error');
+                }
+            } catch (error) {
+                showMessage('Reindex failed: ' + error.message, 'error');
+            }
+        }
+
+        // Switch tab
+        function switchTab(tab) {
+            // Update tabs
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Update content
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            document.getElementById(tab + 'Content').classList.add('active');
+        }
+
+        // Format file size
+        function formatFileSize(bytes) {
+            if (bytes < 1024) return bytes + ' B';
+            if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+            return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+        }
+
+        // Format date
+        function formatDate(timestamp) {
+            const date = new Date(timestamp * 1000);
+            return date.toLocaleDateString() + ' ' + date.toLocaleTimeString();
+        }
+
+        // Initial load
+        window.addEventListener('load', async () => {
+            try {
+                // Browser will automatically show Basic Auth dialog on 401
+                await loadStats();
+                await loadFiles();
+            } catch (error) {
+                console.error('Failed to load admin data:', error);
+            }
+        });
+    </script>
+</body>
+</html>

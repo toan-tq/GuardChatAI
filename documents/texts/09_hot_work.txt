@@ -1,0 +1,401 @@
+SAFECON CONSTRUCTION COMPANY
+HOT WORK SAFETY PROGRAM
+Document No: HW-001
+Revision: 2.4
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Hot work operations create fire and health hazards. This program establishes requirements for safe hot work practices at SafeCon worksites, including welding, cutting, brazing, soldering, and grinding.
+
+================================================================================
+2. DEFINITIONS
+================================================================================
+
+HOT WORK
+Any operation producing sparks, flames, or heat sufficient to ignite materials, including:
+- Arc welding
+- Gas welding and cutting
+- Brazing and soldering
+- Grinding
+- Heat treating
+- Torch-applied roofing
+
+HOT WORK PERMIT
+Written authorization specifying precautions for hot work.
+
+FIRE WATCH
+Personnel dedicated to detecting and extinguishing fires during and after hot work.
+
+================================================================================
+3. HOT WORK PERMIT SYSTEM
+================================================================================
+
+3.1 When Required
+
+Hot work permit required for ALL hot work operations except:
+- Designated hot work areas (welding shops)
+- Areas where fire hazards have been permanently removed
+
+3.2 Permit Contents
+
+- Date and time of work
+- Location specific description
+- Type of hot work
+- Name of operator and fire watch
+- Precautions taken
+- Fire extinguisher location
+- Supervisor authorization
+
+3.3 Permit Duration
+
+- Maximum 8 hours (one shift)
+- New permit required if:
+  - Location changes
+  - Fire hazards change
+  - Work extends beyond permit time
+
+================================================================================
+4. PRE-HOT WORK INSPECTION
+================================================================================
+
+Before issuing permit, supervisor verifies:
+
+4.1 Within 10 Meters (35 feet)
+
+[ ] Combustible materials moved or covered
+[ ] Floors swept clean
+[ ] Flammable liquids removed
+[ ] Flammable vapors eliminated
+[ ] Ducts/conveyors shut down
+
+4.2 Wall and Floor Openings
+
+[ ] Covered to prevent spark passage
+[ ] Fire watch on opposite side if needed
+
+4.3 Fire Protection
+
+[ ] Fire extinguisher within 3 meters
+[ ] Fire watch assigned
+[ ] Sprinkler system operable (if installed)
+[ ] Fire alarm accessible
+
+4.4 Confined Spaces
+
+[ ] Atmosphere tested
+[ ] Ventilation adequate
+[ ] Confined space permit issued
+
+================================================================================
+5. FIRE WATCH REQUIREMENTS
+================================================================================
+
+5.1 When Required
+
+Fire watch required when:
+- Hot work within 10 meters of combustibles
+- Wall/floor openings allow spark passage
+- Combustibles cannot be moved or shielded
+- Materials could ignite from conducted heat
+
+5.2 Fire Watch Duties
+
+Fire watch personnel must:
+- Have fire extinguisher training
+- Know how to activate alarm
+- Watch for fires during work
+- Extinguish incipient fires only
+- Call fire department for larger fires
+- Prevent unauthorized entry
+
+5.3 Duration
+
+Fire watch continues:
+- During all hot work
+- Minimum 30 minutes after hot work complete
+- Longer if materials could smolder
+
+5.4 Fire Watch is Dedicated
+
+Fire watch must NOT:
+- Perform other duties during watch
+- Leave area during watch
+- Be the hot work operator
+
+================================================================================
+6. WELDING AND CUTTING SAFETY
+================================================================================
+
+6.1 General Requirements
+
+Before welding/cutting:
+- Inspect equipment
+- Ensure proper ventilation
+- Verify fire protection in place
+- Confirm permit issued
+
+6.2 Arc Welding
+
+Equipment requirements:
+- Grounding: Workpiece clamped, not through containers
+- Cables: Inspected, properly sized, no repairs within 3 meters of holder
+- Electrode holder: Fully insulated
+
+Operations:
+- Never strike arc on compressed gas cylinder
+- Never weld on containers unless properly cleaned and vented
+- Remove electrode when not in use
+
+6.3 Gas Welding and Cutting
+
+Cylinder storage:
+- Upright, secured to prevent falling
+- Caps in place when not in use
+- Separated: oxygen 6 meters from fuel gases
+- Away from heat sources
+
+Equipment:
+- Regulators: Correct type for gas
+- Hoses: Inspected, proper connections
+- Flashback arrestors: On both hoses at regulator
+
+Operations:
+- Crack valves before attaching regulators
+- Open valves slowly
+- Purge lines before lighting
+- Close valves when done (cylinder valve first)
+
+================================================================================
+7. GRINDING SAFETY
+================================================================================
+
+7.1 Wheel Inspection
+
+Before mounting:
+- Ring test for cracks
+- Check expiration date
+- Verify speed rating matches grinder
+- Inspect for damage
+
+7.2 Guard Requirements
+
+- Guards must be in place
+- Maximum 1/4 turn (90°) exposure for portable grinders
+- Tool rest within 1/8 inch (bench grinders)
+
+7.3 PPE
+
+Required:
+- Face shield over safety glasses
+- Hearing protection
+- Leather gloves
+- Long sleeves recommended
+
+================================================================================
+8. VENTILATION
+================================================================================
+
+8.1 General Ventilation
+
+Adequate general ventilation required for all hot work:
+- Minimum 10,000 cubic feet per welder
+- Cross-ventilation or mechanical exhaust
+
+8.2 Local Exhaust Required
+
+Local exhaust ventilation required when welding:
+- In confined spaces
+- On lead, cadmium, mercury, beryllium
+- On stainless steel, galvanized metal
+- Materials with coatings (paint, plating)
+
+8.3 Local Exhaust Specifications
+
+- Capture velocity: 100 fpm minimum at source
+- Position: As close to arc as practical
+- Do not displace shielding gas
+
+================================================================================
+9. HAZARDOUS MATERIALS
+================================================================================
+
+9.1 Coatings and Plating
+
+Before hot work on coated/plated materials:
+- Identify coating (check SDS)
+- Strip coating if possible
+- Use local exhaust if cannot strip
+- Select appropriate respirator
+
+9.2 Specific Hazards
+
+Material               | Hazard                  | Control
+-----------------------|-------------------------|------------------
+Lead-based paint       | Lead fume, toxic       | HEPA respirator, LEV
+Galvanized steel       | Zinc oxide, metal fume | LEV, PAPR
+Cadmium plating        | Cadmium fume, toxic    | Supplied air, LEV
+Stainless steel        | Hexavalent chromium    | LEV, P100 or PAPR
+Beryllium alloys       | Beryllium, carcinogen  | Supplied air, full containment
+
+9.3 Metal Fume Fever
+
+Symptoms:
+- Flu-like (fever, chills, muscle aches)
+- Typically 4-12 hours after exposure
+- Common with galvanized steel
+
+Prevention:
+- Adequate ventilation
+- Respiratory protection
+- Avoid welding directly on galvanized surfaces
+
+================================================================================
+10. COMPRESSED GAS CYLINDERS
+================================================================================
+
+10.1 Identification
+
+Cylinders identified by:
+- Label (primary method)
+- Color coding (not reliable)
+- Never use unidentified cylinders
+
+10.2 Handling
+
+- Never drop or strike
+- Never use as rollers
+- Never lift by cap or valve
+- Use proper cart for transport
+- Keep caps on when moving
+
+10.3 Storage
+
+- Upright and secured
+- Away from heat (< 125°F)
+- Oxygen separated from fuel gases by 6 meters or fire wall
+- Protected from weather
+- "EMPTY" tags on empty cylinders
+
+10.4 Cylinder Safety
+
+- Never use oil/grease on oxygen equipment
+- Never use oxygen to clean clothing or surfaces
+- Check for leaks with soapy water (never flame)
+- Close valves when not in use
+
+================================================================================
+11. PPE FOR HOT WORK
+================================================================================
+
+11.1 Eye Protection
+
+Arc welding shade requirements:
+Amperage        | Minimum Shade
+----------------|-------------
+< 60            | 7
+60-160          | 10
+160-250         | 12
+250-550         | 14
+
+Gas welding/cutting:
+- Cutting: Shade 3-5
+- Light welding: Shade 4-6
+- Medium welding: Shade 5-8
+
+11.2 Body Protection
+
+- Flame-resistant clothing (no synthetics)
+- Leather welding jacket for heavy work
+- Long sleeves and pants (no cuffs)
+- High-top boots (no laces to catch sparks)
+- Leather welding gloves
+- Leather apron for overhead work
+
+11.3 Hearing Protection
+
+- Insert-type preferred
+- Required when noise > 85 dBA
+
+================================================================================
+12. SPECIAL LOCATIONS
+================================================================================
+
+12.1 Confined Spaces
+
+Additional requirements:
+- Confined space permit required
+- Continuous atmospheric monitoring
+- Ventilation to remove fumes
+- Cylinder/machine outside space
+- Fire watch outside space
+
+12.2 Near Flammable Materials
+
+- Remove materials if possible
+- Cover with fire-resistant blankets
+- Fire watch on both sides of walls/floors
+- Monitor for 60 minutes after work
+
+12.3 On Drums/Containers
+
+- Must be cleaned, purged, and vented
+- Use water filling or inert gas purging
+- Never assume container is safe
+- Test atmosphere before and during
+
+================================================================================
+13. EMERGENCY PROCEDURES
+================================================================================
+
+13.1 Fire
+
+1. Alert others
+2. Use extinguisher if incipient fire
+3. Pull alarm if larger fire
+4. Evacuate
+5. Call 911
+
+13.2 Burns
+
+1. Cool with cool (not cold) water
+2. Do not remove stuck clothing
+3. Cover with clean dressing
+4. Seek medical attention
+
+13.3 Eye Flash (Welder's Flash)
+
+Symptoms: Pain, redness, watering (hours after exposure)
+Treatment:
+1. Cool compress
+2. Artificial tears
+3. Rest eyes in darkness
+4. Seek medical attention if severe
+
+================================================================================
+14. TRAINING
+================================================================================
+
+All hot work personnel trained on:
+- Permit system
+- Fire prevention
+- Equipment operation and inspection
+- Ventilation requirements
+- PPE selection and use
+- Emergency procedures
+
+Fire watch trained on:
+- Fire extinguisher use
+- Alarm procedures
+- Duties and responsibilities
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+James Wilson, Hot Work Program Manager
+
+Last reviewed: September 1, 2024
+Next review: March 1, 2025
+================================================================================

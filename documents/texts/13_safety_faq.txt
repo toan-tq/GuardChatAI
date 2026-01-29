@@ -1,0 +1,209 @@
+SAFECON CONSTRUCTION COMPANY
+SAFETY FREQUENTLY ASKED QUESTIONS
+Document No: FAQ-001
+Revision: 1.5
+Effective Date: January 1, 2025
+
+================================================================================
+GENERAL SAFETY QUESTIONS
+================================================================================
+
+Q: What should I do if I see an unsafe condition?
+A: Report it immediately to your supervisor. You can also report directly to the site safety representative or call the SafeCon safety hotline at (555) 999-0000. You have the right to refuse unsafe work without fear of retaliation.
+
+Q: Can I be fired for reporting safety concerns?
+A: No. SafeCon has a strict no-retaliation policy. Any employee who reports safety concerns in good faith is protected. Retaliation against employees who report safety issues will result in disciplinary action against the retaliator.
+
+Q: Who is responsible for safety on the job site?
+A: Everyone. While management provides resources and oversight, every employee is responsible for working safely, following procedures, and looking out for coworkers. Safety is a team effort.
+
+Q: What is a "near miss" and why should I report it?
+A: A near miss is an incident that could have caused injury or damage but didn't. Reporting near misses helps identify hazards before someone gets hurt. SafeCon has a goal of 5 near miss reports per site per month.
+
+================================================================================
+PERSONAL PROTECTIVE EQUIPMENT (PPE)
+================================================================================
+
+Q: What PPE is required on all SafeCon sites?
+A: The minimum required PPE for all site areas is: hard hat (ANSI Z89.1), safety glasses (ANSI Z87.1), high-visibility vest (Class 2), and steel-toed boots (ASTM F2413). Additional PPE may be required for specific tasks.
+
+Q: Who pays for PPE?
+A: SafeCon provides all required PPE at no cost to employees. This includes hard hats, safety glasses, hearing protection, and gloves. Employees may be required to provide their own safety boots, but SafeCon offers a boot allowance.
+
+Q: How often should I replace my hard hat?
+A: Replace your hard hat: after any significant impact, if cracked or damaged, if exposed to chemicals, after 5 years from manufacture date (check date stamp inside), or if the suspension is worn or damaged.
+
+Q: What do the different hard hat colors mean?
+A: White = supervisors/engineers, Yellow = laborers/visitors, Blue = electricians, Green = safety personnel, Orange = crane operators, Red = fire watch, Brown = welders.
+
+Q: Can I wear a baseball cap under my hard hat?
+A: Only SafeCon-approved hard hat liners may be worn. Baseball caps worn with brim forward can interfere with proper hard hat suspension fit. Winter liners are acceptable as long as they don't affect the hard hat fit.
+
+================================================================================
+FALL PROTECTION
+================================================================================
+
+Q: At what height is fall protection required?
+A: Fall protection is required at 1.8 meters (6 feet) above a lower level for general construction. This includes guardrails, safety nets, or personal fall arrest systems.
+
+Q: Can I use a body belt for fall protection?
+A: No. Body belts are not permitted for fall arrest. Only full body harnesses meeting ANSI Z359.11 are allowed for fall arrest. Body belts may only be used for positioning.
+
+Q: How do I know if my harness fits correctly?
+A: The harness should be snug but allow freedom of movement. The dorsal D-ring should be between your shoulder blades. Leg straps should be snug against your thighs. Chest strap should be at mid-chest level. If you can fit more than a fist between the straps and your body, it's too loose.
+
+Q: What happens after a fall arrest event?
+A: After any fall arrest: the equipment must be immediately removed from service, you must be medically evaluated even if you feel fine, and an incident investigation is required. The harness and lanyard/SRL must be inspected by a competent person before being returned to service (most are removed from service permanently after a fall).
+
+================================================================================
+ELECTRICAL SAFETY
+================================================================================
+
+Q: How close can I work to power lines?
+A: Unqualified workers must stay at least 3 meters (10 feet) from power lines up to 50kV. For higher voltages, add 10cm per 10kV. If you don't know the voltage, stay at least 3 meters away and contact the utility company.
+
+Q: What should I do if my equipment contacts a power line?
+A: Stay in the vehicle - do not step out. Warn others to stay away (at least 20 meters). Call 911 and the utility company. Wait for the utility to de-energize the line. Only exit if there's an immediate danger like fire - and if so, jump clear (don't step down) and shuffle away with feet together.
+
+Q: Do I need to use a GFCI?
+A: Yes. All 120V, 15/20A receptacles on construction sites must be GFCI protected. Test GFCIs before each use.
+
+Q: What is the lockout/tagout procedure?
+A: Before working on equipment: notify affected employees, identify all energy sources, isolate equipment, apply locks and tags, release stored energy, and verify zero energy state. Only the person who applied the lock can remove it.
+
+================================================================================
+SCAFFOLDING
+================================================================================
+
+Q: Who can erect scaffolding?
+A: Only trained and competent persons can erect, move, or dismantle scaffolding. Users must also be trained on scaffold hazards and safe use.
+
+Q: When are guardrails required on scaffolds?
+A: Guardrails are required on scaffolds when the platform is more than 3 meters (10 feet) above the ground or floor.
+
+Q: Can I use a ladder on a scaffold platform?
+A: Ladders on scaffold platforms are prohibited unless the scaffold is specifically designed for it (documented by manufacturer). The ladder creates fall and tip-over hazards.
+
+Q: What is the maximum gap between planks?
+A: Maximum 2.5 cm (1 inch) between planks, except where necessary to fit around uprights. Planks must extend at least 15 cm (6 inches) beyond supports but not more than 30 cm (12 inches).
+
+================================================================================
+EXCAVATIONS
+================================================================================
+
+Q: At what depth is protection required in trenches?
+A: Trenches 1.5 meters (5 feet) or deeper require protective systems (sloping, shoring, or shielding). However, excavations of any depth may require protection if there are indications of potential cave-in.
+
+Q: What is a "competent person" for excavations?
+A: A competent person can identify existing and predictable hazards, has authority to eliminate them immediately, can classify soil types, select protective systems, and conduct inspections. At least one competent person must be on site whenever excavation work occurs.
+
+Q: How far from the edge should spoil piles be placed?
+A: Spoil piles must be at least 0.6 meters (2 feet) from the edge of the excavation.
+
+Q: How often should excavations be inspected?
+A: Before each shift, after any hazard-increasing event (rain, vibration, freeze/thaw), and whenever conditions change.
+
+================================================================================
+HOT WORK
+================================================================================
+
+Q: When is a hot work permit required?
+A: A hot work permit is required for all welding, cutting, brazing, and grinding operations EXCEPT in designated hot work areas (welding shops) where fire hazards have been permanently controlled.
+
+Q: How long must fire watch continue after hot work?
+A: Fire watch must continue for at least 30 minutes after hot work is completed. Longer monitoring may be required if combustibles could smolder.
+
+Q: Can the welder also be the fire watch?
+A: No. The fire watch must be a separate person dedicated solely to watching for fires. They cannot perform other duties during the fire watch.
+
+================================================================================
+CRANE OPERATIONS
+================================================================================
+
+Q: What certifications do crane operators need?
+A: All crane operators must have current NCCCO, CIC, NCCER, or equivalent certification for the specific crane type and capacity, plus a valid medical certificate.
+
+Q: What is a "critical lift"?
+A: A critical lift requires additional planning and includes: loads exceeding 75% of rated capacity, lifts over occupied spaces, multiple cranes lifting one load, personnel hoisting, and lifts near power lines.
+
+Q: How close can a crane work to power lines?
+A: Minimum 3 meters (10 feet) from lines up to 50kV. Greater distances required for higher voltages. A dedicated spotter is required when cranes operate near power lines.
+
+================================================================================
+CONFINED SPACES
+================================================================================
+
+Q: What is a permit-required confined space?
+A: A confined space that has one or more of these hazards: hazardous atmosphere, material that could engulf an entrant, walls that could trap someone, or any other recognized serious hazard.
+
+Q: What are acceptable atmospheric conditions for entry?
+A: Oxygen: 19.5%-23.5%, Flammable gas: less than 10% LEL, Toxic gases: below permissible exposure limits. Test before entry and monitor continuously during work.
+
+Q: Can the attendant enter the space to rescue someone?
+A: No. The attendant must NEVER enter the confined space. The attendant's role is to summon rescue services, maintain communication, and prevent unauthorized entry.
+
+================================================================================
+EMERGENCY PROCEDURES
+================================================================================
+
+Q: What should I do when I hear the evacuation alarm?
+A: Stop work, shut down equipment if safe (under 10 seconds), leave belongings, proceed to the nearest exit, go directly to the assembly area, and report to your supervisor for headcount.
+
+Q: Where are the assembly areas?
+A: Assembly areas are site-specific and posted on the site map. The primary area is at least 150 meters from buildings. A secondary area is designated if the primary is blocked.
+
+Q: What do I do if I find someone injured?
+A: Ensure the scene is safe, call for help/911, do not move the victim unless there's immediate danger, provide first aid if trained, and send someone to guide emergency responders to the location.
+
+================================================================================
+TRAINING
+================================================================================
+
+Q: What training do I need before starting work?
+A: All new employees must complete the 4-hour General Safety Orientation and 1-hour Site-Specific Orientation before starting work. Additional training depends on your job tasks.
+
+Q: How often do I need refresher training?
+A: Most safety training requires annual refreshers. Some specialized training (excavation competent person, aerial lift) requires refreshers every 3 years. Check the training matrix for your specific requirements.
+
+Q: Where can I find my training records?
+A: Training records are maintained in the corporate safety management system. Contact your supervisor or the Training Coordinator at training@safecon.com to verify your training status.
+
+================================================================================
+REPORTING AND DOCUMENTATION
+================================================================================
+
+Q: Do I need to report a minor cut that only needed a bandage?
+A: Yes. All injuries must be reported to your supervisor immediately, regardless of severity. This helps identify hazards and prevents more serious injuries.
+
+Q: What's the difference between a recordable injury and a lost time injury?
+A: A recordable injury requires medical treatment beyond first aid, involves work restrictions, or results in lost time. A lost time injury specifically results in days away from work.
+
+Q: How do I report a safety concern anonymously?
+A: You can call the SafeCon safety hotline at (555) 999-0000 and report anonymously, or submit an anonymous report through the safety management system portal.
+
+================================================================================
+CONTRACTOR QUESTIONS
+================================================================================
+
+Q: Do SafeCon safety rules apply to subcontractors?
+A: Yes. All contractors and subcontractors working on SafeCon sites must follow SafeCon safety procedures and meet the same training requirements as employees.
+
+Q: Do I need to attend SafeCon orientation if I already have OSHA 10?
+A: Yes. OSHA 10 is required, but you must also complete SafeCon's site-specific orientation to learn about our specific procedures, hazards, and emergency plans.
+
+================================================================================
+CONTACT INFORMATION
+================================================================================
+
+SafeCon 24-Hour Safety Hotline: (555) 999-0000
+Corporate Safety Director: John Martinez - (555) 123-4567
+Training Coordinator: Susan Miller - (555) 123-4575
+Workers Compensation: (555) 123-4580
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+
+Last reviewed: November 15, 2024
+Next review: May 15, 2025
+================================================================================

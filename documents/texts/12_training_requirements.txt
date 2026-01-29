@@ -1,0 +1,458 @@
+SAFECON CONSTRUCTION COMPANY
+SAFETY TRAINING REQUIREMENTS
+Document No: TR-001
+Revision: 2.7
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Training is essential for preventing incidents and ensuring regulatory compliance. This document outlines mandatory safety training requirements for all SafeCon employees and contractors.
+
+================================================================================
+2. NEW EMPLOYEE ORIENTATION
+================================================================================
+
+2.1 Before Starting Work
+
+All new employees must complete:
+
+GENERAL SAFETY ORIENTATION (4 hours)
+- Company safety policy
+- Employee responsibilities
+- Hazard communication (GHS/SDS)
+- Emergency procedures
+- PPE requirements
+- Incident reporting
+- Drug and alcohol policy
+
+Completed: First day, before any work assignment
+
+2.2 Site-Specific Orientation (1 hour)
+
+Before working at any new site:
+- Site hazards and controls
+- Emergency evacuation routes
+- Assembly areas
+- First aid/emergency contacts
+- Site-specific rules
+
+================================================================================
+3. REQUIRED TRAINING BY ROLE
+================================================================================
+
+3.1 All Construction Workers
+
+Training                          | Initial | Refresher
+----------------------------------|---------|------------
+General Safety Orientation        | Yes     | Annual
+Hazard Communication             | Yes     | Annual
+PPE Selection and Use            | Yes     | Annual
+Fall Protection Awareness        | Yes     | Annual
+Emergency Action Plan            | Yes     | Annual
+
+3.2 Supervisors/Foremen
+
+All worker training PLUS:
+
+Training                          | Initial | Refresher
+----------------------------------|---------|------------
+Supervisor Safety Responsibilities| Yes     | Annual
+Incident Investigation           | Yes     | Every 3 years
+Safety Inspection Techniques     | Yes     | Every 3 years
+Crew Safety Meetings             | Yes     | Annual
+
+3.3 Site Managers
+
+All supervisor training PLUS:
+
+Training                          | Initial | Refresher
+----------------------------------|---------|------------
+OSHA 30-Hour Construction        | Yes     | N/A (once)
+Emergency Coordinator            | Yes     | Every 3 years
+Regulatory Compliance            | Yes     | Annual
+
+================================================================================
+4. HAZARD-SPECIFIC TRAINING
+================================================================================
+
+4.1 Fall Protection (4 hours)
+
+Required for workers exposed to fall hazards > 1.8 m (6 feet)
+
+Content:
+- Fall hazard recognition
+- Fall protection systems
+- Equipment inspection
+- Proper use of harnesses
+- Rescue procedures
+
+Refresher: Annual
+
+4.2 Scaffolding (4 hours)
+
+Required for scaffold users and erectors
+
+Users:
+- Hazard recognition
+- Maximum load capacity
+- Safe access
+
+Erectors (additional):
+- Erection and dismantling procedures
+- Fall protection during erection
+- Scaffold inspection
+
+Refresher: Annual
+
+4.3 Confined Space Entry (4 hours)
+
+Required for entrants, attendants, entry supervisors
+
+Content:
+- Hazard recognition
+- Atmospheric testing
+- Entry procedures
+- Rescue procedures
+
+Additional for entry supervisors (2 hours):
+- Permit system
+- Evaluating entry conditions
+
+Refresher: Annual
+
+4.4 Excavation/Trenching Competent Person (8 hours)
+
+Required for competent persons overseeing excavations
+
+Content:
+- Soil classification
+- Protective system selection
+- Hazard recognition
+- Inspection requirements
+- OSHA requirements
+
+Refresher: Every 3 years
+
+4.5 Electrical Safety (4 hours)
+
+Required for workers exposed to electrical hazards
+
+Qualified persons (additional 8 hours):
+- Lockout/tagout
+- Approach distances
+- Testing procedures
+- Electrical PPE
+
+Refresher: Annual
+
+4.6 Crane and Rigging
+
+Crane Operators:
+- NCCCO, CIC, or equivalent certification
+- Site-specific familiarization
+
+Signal Persons (4 hours):
+- Hand signals
+- Communication procedures
+- Qualified through training or certification
+
+Riggers (8 hours):
+- Rigging principles
+- Sling selection and inspection
+- Load calculations
+
+Refresher: Every 3 years (certification renewal as required)
+
+4.7 Hot Work/Welding (4 hours)
+
+Required for welders, cutters, and fire watch
+
+Content:
+- Fire prevention
+- Permit system
+- PPE requirements
+- Ventilation
+- Compressed gas safety
+
+Fire Watch (2 hours):
+- Fire watch duties
+- Fire extinguisher use
+- Emergency procedures
+
+Refresher: Annual
+
+================================================================================
+5. EQUIPMENT-SPECIFIC TRAINING
+================================================================================
+
+5.1 Powered Industrial Trucks (Forklifts) (8 hours)
+
+Content:
+- Operating instructions
+- Warnings and precautions
+- Truck-related topics
+- Workplace-related topics
+- Practical evaluation
+
+Refresher: Every 3 years or after incident/observed unsafe operation
+
+5.2 Aerial Lifts (4 hours)
+
+Content:
+- Manufacturer instructions
+- Workplace hazards
+- Fall protection requirements
+- Safe operation
+
+Practical demonstration required.
+Refresher: Every 3 years
+
+5.3 Heavy Equipment (Site-specific)
+
+Training required before operating:
+- Excavators
+- Loaders
+- Dozers
+- Compactors
+- Other heavy equipment
+
+Content:
+- Manufacturer requirements
+- Pre-operation inspection
+- Safe operating procedures
+- Site-specific hazards
+
+================================================================================
+6. HEALTH-RELATED TRAINING
+================================================================================
+
+6.1 Respiratory Protection (2 hours)
+
+Required for workers using respirators
+
+Content:
+- When respirators necessary
+- Respirator selection
+- User seal check
+- Maintenance and storage
+- Medical evaluation requirements
+
+Fit testing: Initial and annual
+Refresher: Annual
+
+6.2 Hearing Conservation (1 hour)
+
+Required for workers in hearing conservation program (exposure > 85 dBA)
+
+Content:
+- Effects of noise
+- Hearing protection selection and use
+- Audiometric testing purpose
+- Company hearing conservation program
+
+Refresher: Annual
+
+6.3 Bloodborne Pathogens (2 hours)
+
+Required for designated first aid providers
+
+Content:
+- Exposure risks
+- Universal precautions
+- PPE requirements
+- Exposure response
+
+Refresher: Annual
+
+================================================================================
+7. SPECIALIZED TRAINING
+================================================================================
+
+7.1 First Aid/CPR/AED (8 hours)
+
+Required for designated first aid responders
+Minimum 1 per 25 workers or as required by site
+
+Certification valid: 2 years
+Include: Adult CPR, AED, first aid for common injuries
+
+7.2 Hazardous Waste Operations (HAZWOPER)
+
+40-hour: Workers at hazardous waste sites
+24-hour: Occasional site workers
+8-hour refresher: Annual
+
+7.3 Lead Awareness (2 hours)
+
+Required for workers who may disturb lead-containing materials
+
+Content:
+- Health effects
+- Exposure limits
+- Work practices
+- PPE requirements
+
+7.4 Silica Awareness (2 hours)
+
+Required for workers exposed to respirable crystalline silica
+
+Content:
+- Health effects
+- Exposure limits
+- Control measures
+- Respiratory protection
+
+================================================================================
+8. TRAINING DOCUMENTATION
+================================================================================
+
+8.1 Records Required
+
+For each training:
+- Employee name
+- Training topic
+- Date completed
+- Trainer name/qualifications
+- Test scores (if applicable)
+- Signature
+
+8.2 Record Retention
+
+Training records retained:
+- Duration of employment PLUS 3 years
+- Medical/exposure records: 30 years
+- OSHA certification: Per certification requirements
+
+8.3 Training Verification
+
+Before assigning work:
+- Verify required training complete
+- Check training expiration dates
+- Document verification
+
+================================================================================
+9. CONTRACTOR TRAINING
+================================================================================
+
+9.1 Requirements
+
+Contractors must:
+- Provide training documentation upon request
+- Complete SafeCon site orientation
+- Meet same training standards as employees
+
+9.2 Verification
+
+SafeCon verifies:
+- OSHA 10/30 completion
+- Task-specific training
+- Equipment certifications
+
+================================================================================
+10. TRAINING DELIVERY METHODS
+================================================================================
+
+10.1 Acceptable Methods
+
+- Classroom instruction
+- Online/computer-based (where permitted)
+- On-the-job training
+- Toolbox talks (for refreshers only)
+
+10.2 Practical Demonstration
+
+Required for:
+- Fall protection equipment use
+- Respirator fit testing
+- Equipment operation
+- Fire extinguisher use
+
+10.3 Language Requirements
+
+Training provided in language worker understands.
+Interpreters used when necessary.
+
+================================================================================
+11. COMPETENCY VERIFICATION
+================================================================================
+
+11.1 Testing
+
+Written or oral testing required for:
+- Confined space entry
+- Fall protection (competent person)
+- Excavation (competent person)
+- Crane operation
+
+Minimum passing score: 80%
+
+11.2 Practical Evaluation
+
+Skills demonstration required for:
+- Equipment operation
+- PPE use
+- Emergency procedures
+
+================================================================================
+12. TRAINING MATRIX
+================================================================================
+
+JOB TITLE: General Laborer
+Required Training:
+[X] General Safety Orientation
+[X] Hazard Communication
+[X] Fall Protection Awareness
+[X] PPE
+[X] Emergency Action Plan
+
+JOB TITLE: Carpenter
+Required Training:
+All General Laborer training PLUS:
+[X] Fall Protection User
+[X] Scaffold User
+[X] Power Tool Safety
+
+JOB TITLE: Electrician
+Required Training:
+All General Laborer training PLUS:
+[X] Electrical Safety (Qualified)
+[X] Lockout/Tagout
+[X] Arc Flash Awareness
+
+JOB TITLE: Equipment Operator
+Required Training:
+All General Laborer training PLUS:
+[X] Equipment-specific training
+[X] Excavation awareness
+
+JOB TITLE: Welder
+Required Training:
+All General Laborer training PLUS:
+[X] Hot Work/Fire Prevention
+[X] Respiratory Protection
+
+================================================================================
+13. TRAINING RESOURCES
+================================================================================
+
+Training Coordinator: Susan Miller
+Phone: (555) 123-4575
+Email: training@safecon.com
+
+Online Training Portal: training.safecon.com
+
+External Training Providers:
+- OSHA Training Institute
+- National Safety Council
+- Equipment manufacturers
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Susan Miller, Training Coordinator
+
+Last reviewed: October 15, 2024
+Next review: April 15, 2025
+================================================================================

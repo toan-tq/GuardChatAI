@@ -1,0 +1,443 @@
+SAFECON CONSTRUCTION COMPANY
+EMERGENCY ACTION PLAN
+Document No: EAP-001
+Revision: 3.0
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+This Emergency Action Plan (EAP) establishes procedures for responding to emergencies at SafeCon construction sites. All employees must be familiar with these procedures and know their roles in an emergency.
+
+================================================================================
+2. EMERGENCY CONTACTS
+================================================================================
+
+EMERGENCY (Fire, Medical, Police): 911
+
+SafeCon 24-Hour Emergency Hotline: (555) 999-0000
+
+Corporate Safety Director: John Martinez
+Office: (555) 123-4567
+Mobile: (555) 123-9999
+
+Poison Control: (800) 222-1222
+
+Local Hospital: [Site-specific - post at site]
+Address: [Site-specific]
+
+Utility Emergency:
+Electric: [Site-specific]
+Gas: [Site-specific]
+Water: [Site-specific]
+
+================================================================================
+3. TYPES OF EMERGENCIES
+================================================================================
+
+This plan addresses:
+- Fire and explosion
+- Medical emergency
+- Severe weather (tornado, lightning, flood)
+- Structural collapse
+- Hazardous material release
+- Utility emergency (gas leak, electrical)
+- Security threat (active shooter, bomb threat)
+- Excavation cave-in
+
+================================================================================
+4. ALARM SYSTEMS
+================================================================================
+
+4.1 Emergency Signals
+
+CONTINUOUS AIR HORN (3+ seconds):
+- EVACUATE immediately
+- Go to assembly area
+
+THREE SHORT BLASTS:
+- ALL CLEAR
+- Return to work
+
+VERBAL ANNOUNCEMENT:
+- Specific instructions via radio/PA
+
+4.2 Alarm Locations
+
+Air horns located at:
+- Site office
+- Each floor/level
+- Near high-hazard areas
+- Every 60 meters in large open areas
+
+================================================================================
+5. EVACUATION PROCEDURES
+================================================================================
+
+5.1 General Evacuation
+
+When alarm sounds or evacuation ordered:
+
+1. Stop work immediately
+2. Shut down equipment if safe to do so (< 10 seconds)
+3. Leave tools and materials
+4. Proceed to nearest exit
+5. Help disabled workers if safe
+6. Do NOT use elevators
+7. Go directly to assembly area
+8. Report to supervisor for headcount
+
+5.2 Assembly Areas
+
+Primary: [Site-specific - minimum 150 meters from buildings]
+Secondary: [Site-specific - use if primary blocked]
+
+Assembly areas marked with:
+- "EMERGENCY ASSEMBLY AREA" sign
+- Company logo
+- Area number
+
+5.3 Accountability
+
+Supervisors:
+- Take attendance at assembly area
+- Report count to Site Emergency Coordinator
+- Report missing persons immediately
+
+Do NOT re-enter site until "ALL CLEAR" given.
+
+================================================================================
+6. FIRE EMERGENCY
+================================================================================
+
+6.1 If You Discover Fire
+
+R.A.C.E. Protocol:
+
+R - RESCUE anyone in immediate danger (if safe)
+A - ALARM - sound alarm, call 911
+C - CONFINE - close doors to limit spread
+E - EXTINGUISH or EVACUATE
+
+6.2 Fire Extinguisher Use
+
+Use extinguisher only if:
+- Fire is small (contained to area of origin)
+- Room is not filled with smoke
+- You have clear exit behind you
+- You know how to use extinguisher
+
+P.A.S.S. Method:
+P - PULL the pin
+A - AIM at base of fire
+S - SQUEEZE the handle
+S - SWEEP side to side
+
+6.3 If Caught in Smoke
+
+- Stay low - crawl if necessary
+- Cover mouth with cloth
+- Feel doors before opening (if hot, don't open)
+- Go to window, signal for help if trapped
+
+================================================================================
+7. MEDICAL EMERGENCY
+================================================================================
+
+7.1 Immediate Response
+
+1. Ensure scene is safe
+2. Call for help / Call 911
+3. Do NOT move victim unless danger present
+4. Send someone to guide emergency responders
+
+7.2 First Aid
+
+Trained first aid responders:
+- Listed on site emergency board
+- Identified by green hard hat
+
+First aid kits located:
+- Site office
+- Each floor/work area
+- Near high-hazard operations
+
+7.3 AED Locations
+
+AED (Automated External Defibrillator) located:
+- Site office
+- [Additional site-specific locations]
+
+7.4 Bloodborne Pathogen Protection
+
+When providing first aid:
+- Use gloves
+- Use CPR barrier device
+- Do not touch blood with bare skin
+- Report any exposure
+
+================================================================================
+8. SEVERE WEATHER
+================================================================================
+
+8.1 Lightning
+
+When lightning within 10 miles:
+- All outdoor work stops
+- Workers move to enclosed building or vehicle
+- Stay away from tall objects, water, metal
+- Wait 30 minutes after last lightning before resuming
+
+8.2 Tornado
+
+TORNADO WATCH (conditions favorable):
+- Monitor weather radio
+- Prepare to take shelter
+- Identify nearest shelter location
+
+TORNADO WARNING (tornado sighted/detected):
+- Sound evacuation alarm
+- Move to designated shelter immediately
+- Interior room, lowest floor
+- Stay away from windows
+- Protect head
+
+Shelter locations:
+- Basement if available
+- Interior rooms
+- Storm shelter
+
+8.3 High Winds
+
+Stop work when:
+- Sustained winds > 30 mph for crane operations
+- Sustained winds > 40 mph for most construction
+- Gusts make work unsafe
+
+Secure loose materials before high winds arrive.
+
+8.4 Extreme Heat
+
+Heat illness prevention:
+- Provide water, rest, shade
+- Acclimatization for new workers
+- Monitor workers for symptoms
+
+Heat emergency symptoms:
+- Confusion, slurred speech
+- Loss of consciousness
+- Hot, dry skin
+- Seizures
+
+Response: Call 911, cool worker immediately.
+
+================================================================================
+9. STRUCTURAL COLLAPSE
+================================================================================
+
+9.1 If Collapse Occurs
+
+1. Evacuate area immediately
+2. Sound alarm
+3. Call 911
+4. Account for all workers
+5. Do NOT enter collapse zone
+
+9.2 If Trapped
+
+- Do not move around (may cause further collapse)
+- Cover mouth to avoid dust
+- Tap on pipe/wall to signal location
+- Conserve energy
+- Wait for rescue
+
+9.3 Rescue Operations
+
+Only trained rescue teams enter collapse zone.
+- Mark potential victim locations
+- Establish rescue perimeter
+- Wait for professional rescue
+
+================================================================================
+10. HAZARDOUS MATERIAL RELEASE
+================================================================================
+
+10.1 Small Release (< 1 gallon, known material)
+
+If trained:
+1. Alert nearby workers
+2. Don appropriate PPE
+3. Stop source if safe
+4. Contain with absorbent
+5. Clean up per SDS
+6. Notify supervisor
+
+10.2 Large Release or Unknown Material
+
+1. Evacuate area immediately
+2. Move UPWIND and UPHILL
+3. Sound alarm
+4. Call 911 and report:
+   - Material (if known)
+   - Quantity
+   - Location
+   - Injuries
+5. Do NOT attempt cleanup
+6. Prevent others from entering area
+
+10.3 Evacuation Distances
+
+Unknown material: 330 meters (1000 feet) minimum
+Known hazardous material: Per Emergency Response Guidebook
+
+================================================================================
+11. UTILITY EMERGENCY
+================================================================================
+
+11.1 Gas Leak
+
+If you smell gas:
+1. Do NOT operate electrical switches
+2. Do NOT use phones in area
+3. Evacuate area immediately
+4. Move upwind
+5. Call 911 from safe distance
+6. Call gas company
+
+11.2 Electrical Emergency
+
+Downed power line:
+- Assume ALL lines are energized
+- Stay 10 meters away minimum
+- Do NOT touch or approach
+- Call 911 and utility company
+- Keep others away
+
+Electrical contact victim:
+- Do NOT touch victim if still in contact
+- De-energize if possible
+- Call 911
+- Begin CPR if needed after contact broken
+
+11.3 Water Main Break
+
+1. Notify supervisor
+2. Evacuate if undermining structures
+3. Call utility company
+4. Shut off valves if accessible and safe
+
+================================================================================
+12. SECURITY THREATS
+================================================================================
+
+12.1 Active Shooter
+
+RUN - HIDE - FIGHT
+
+RUN (if safe path):
+- Leave belongings
+- Help others if possible
+- Keep hands visible
+- Follow police instructions
+
+HIDE (if cannot run):
+- Lock/barricade door
+- Turn off lights
+- Silence phone
+- Hide behind solid objects
+- Remain quiet
+
+FIGHT (last resort):
+- Commit to action
+- Use improvised weapons
+- Act with aggression
+
+12.2 Bomb Threat
+
+If threat received:
+1. Get as much information as possible
+2. Note caller's voice, background noise
+3. Notify supervisor immediately
+4. Call 911
+5. Do NOT use radio/cell phone near suspicious items
+6. Evacuate if ordered
+
+Suspicious package:
+- Do NOT touch
+- Evacuate area
+- Call 911
+
+================================================================================
+13. EXCAVATION CAVE-IN
+================================================================================
+
+1. Evacuate area around excavation
+2. Call 911 immediately
+3. Account for all workers
+4. Mark location of buried workers
+5. Do NOT enter excavation
+6. Wait for trained rescue team
+
+Attempting unplanned rescue often results in additional deaths.
+
+================================================================================
+14. EMERGENCY EQUIPMENT LOCATIONS
+================================================================================
+
+Each site must post map showing:
+- Fire extinguishers
+- First aid kits
+- AED
+- Emergency exits
+- Assembly areas
+- Utility shutoffs
+- Emergency phone
+- Eyewash/safety shower
+
+================================================================================
+15. TRAINING
+================================================================================
+
+All employees trained on:
+- Alarm signals
+- Evacuation routes
+- Assembly areas
+- Emergency contacts
+
+Drills:
+- Evacuation drill: Minimum annually
+- Fire extinguisher training: Annually for designated users
+- First aid/CPR: Every 2 years for designated responders
+
+================================================================================
+16. SITE-SPECIFIC INFORMATION
+================================================================================
+
+Complete for each site:
+
+Site Name: _________________________________
+Site Address: ______________________________
+Site Emergency Coordinator: _________________
+Phone: ____________________________________
+
+Nearest Hospital: __________________________
+Address: __________________________________
+Phone: ____________________________________
+
+Primary Assembly Area: _____________________
+Secondary Assembly Area: ___________________
+
+Utility Contacts:
+Electric: _________________________________
+Gas: _____________________________________
+Water: ___________________________________
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Michael Chen, CEO
+
+Last reviewed: December 1, 2024
+Next review: June 1, 2025
+================================================================================

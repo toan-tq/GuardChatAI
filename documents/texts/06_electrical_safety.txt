@@ -1,0 +1,367 @@
+SAFECON CONSTRUCTION COMPANY
+ELECTRICAL SAFETY PROGRAM
+Document No: ES-001
+Revision: 2.5
+Effective Date: January 1, 2025
+
+================================================================================
+1. PURPOSE
+================================================================================
+
+Electrical hazards cause approximately 140 deaths and 4,000 injuries annually in the construction industry. This program establishes requirements to protect SafeCon employees from electrical hazards during construction activities.
+
+================================================================================
+2. SCOPE
+================================================================================
+
+This program applies to:
+- Working on or near electrical equipment
+- Use of electrical tools and equipment
+- Temporary power distribution
+- Working near overhead power lines
+- Underground utility work
+
+================================================================================
+3. QUALIFIED VS. UNQUALIFIED PERSONS
+================================================================================
+
+3.1 Qualified Person
+
+An employee who:
+- Has training in electrical hazards
+- Can distinguish exposed live parts
+- Knows approach distances
+- Can determine voltage levels
+- Has specific training for the task
+
+ONLY qualified persons may work on exposed energized electrical conductors.
+
+3.2 Unqualified Person
+
+All other employees. May not approach exposed energized parts closer than specified distances in Section 7.
+
+================================================================================
+4. ELECTRICAL HAZARDS
+================================================================================
+
+4.1 Shock
+
+Current flowing through body causes:
+- 1 mA: Perception threshold
+- 5 mA: Maximum safe current
+- 10-20 mA: Muscle paralysis (can't let go)
+- 50-100 mA: Ventricular fibrillation
+- > 2A: Cardiac arrest, severe burns
+
+4.2 Arc Flash
+
+Electrical arc produces:
+- Temperatures up to 35,000°F
+- Molten metal spray
+- Intense light (blindness)
+- Pressure wave
+- Sound blast (hearing damage)
+
+4.3 Arc Blast
+
+Pressure wave from arc flash can:
+- Throw workers across rooms
+- Cause impact injuries
+- Rupture eardrums
+
+================================================================================
+5. LOCKOUT/TAGOUT (LOTO)
+================================================================================
+
+5.1 When Required
+
+LOTO required when:
+- Workers exposed to electrical hazards
+- During maintenance or servicing
+- When guards removed
+- When safety devices bypassed
+
+5.2 LOTO Procedure
+
+STEP 1: Notify affected employees
+STEP 2: Identify all energy sources
+STEP 3: Isolate equipment from energy sources
+STEP 4: Apply locks and tags
+STEP 5: Release stored energy
+STEP 6: Verify zero energy state
+
+5.3 Lock and Tag Requirements
+
+Locks:
+- Individually assigned, uniquely keyed
+- Durable enough for environment
+- Employee's name on lock
+
+Tags:
+- "DANGER - DO NOT OPERATE"
+- Employee name, date, reason
+- Durable, securely attached
+
+5.4 Verification
+
+After LOTO applied:
+- Attempt to start equipment
+- Use voltage tester to verify zero energy
+- Test tester before and after use
+
+================================================================================
+6. GROUND FAULT PROTECTION
+================================================================================
+
+6.1 Ground Fault Circuit Interrupters (GFCI)
+
+REQUIRED for:
+- All 120V, 15/20A receptacles on construction sites
+- Receptacles not part of permanent wiring
+- All temporary power
+
+GFCIs trip at 5 mA ground fault within 25 milliseconds.
+
+6.2 GFCI Testing
+
+Test GFCIs:
+- Before each day's use
+- After any electrical disturbance
+- Monthly documented test
+
+Test procedure:
+1. Plug in equipment
+2. Press TEST button
+3. Verify power disconnected
+4. Press RESET button
+5. Verify power restored
+
+6.3 Assured Equipment Grounding Conductor Program
+
+Alternative to GFCI (rarely used):
+- Visual inspection before each use
+- Electrical continuity tests every 3 months
+- Documented testing program
+
+================================================================================
+7. SAFE APPROACH DISTANCES
+================================================================================
+
+7.1 Overhead Power Lines - Unqualified Persons
+
+Voltage                | Minimum Distance
+-----------------------|------------------
+Up to 50 kV           | 3.0 m (10 feet)
+Over 50 kV            | 3.0 m + 10 cm per 10 kV over 50 kV
+Unknown voltage       | 3.0 m (10 feet) minimum
+
+7.2 Overhead Power Lines - Qualified Persons
+
+Voltage                | Minimum Distance
+-----------------------|------------------
+Up to 300 V           | Avoid contact
+301 V - 750 V         | 0.3 m (1 foot)
+751 V - 15 kV         | 0.7 m (2 feet)
+15.1 kV - 36 kV       | 0.9 m (3 feet)
+36.1 kV - 46 kV       | 1.2 m (4 feet)
+46.1 kV - 72.5 kV     | 1.5 m (5 feet)
+72.6 kV - 121 kV      | 2.1 m (7 feet)
+138 kV - 145 kV       | 2.4 m (8 feet)
+
+================================================================================
+8. WORKING NEAR OVERHEAD POWER LINES
+================================================================================
+
+8.1 Equipment Operations
+
+When operating equipment near overhead lines:
+
+STEP 1: Assume all lines are energized
+STEP 2: Determine voltage (contact utility if unknown)
+STEP 3: Maintain safe distance (see Section 7)
+STEP 4: Use spotter when within 15 meters of lines
+STEP 5: Consider de-energizing or barriers if work close
+
+8.2 Equipment-Specific Requirements
+
+Cranes: Maintain 3-meter (10 ft) minimum clearance
+Concrete pumps: Never extend boom under power lines
+Scaffolds: Assemble away from lines, then move if needed
+Ladders: Never use metal ladders near electrical hazards
+
+8.3 If Contact Occurs
+
+If vehicle/equipment contacts power line:
+1. STAY IN VEHICLE - assume energized
+2. Warn others to stay away (20 meters)
+3. Call utility company
+4. Wait for utility to de-energize
+
+If MUST exit (fire, imminent danger):
+1. Jump clear - do not step down
+2. Keep feet together, shuffle away
+3. Do not touch vehicle and ground simultaneously
+
+================================================================================
+9. PORTABLE ELECTRICAL EQUIPMENT
+================================================================================
+
+9.1 Extension Cords
+
+Requirements:
+- Three-wire type (grounded)
+- Rated for intended use
+- Protected from damage
+- Not run through windows/doors (pinch points)
+- Not fastened with staples or nails
+
+Prohibited:
+- Damaged or repaired cords
+- Hard wiring in place of permanent wiring
+- Daisy-chaining multiple cords
+
+9.2 Portable Tools
+
+Before use, inspect:
+- Cord for damage
+- Plug for damage (bent prongs, missing ground)
+- Housing for cracks
+- Guards in place
+
+Double-insulated tools:
+- Acceptable substitute for grounding
+- Marked with square-within-square symbol
+
+9.3 Temporary Lighting
+
+Requirements:
+- Guards over all bulbs
+- Grounded unless double-insulated
+- Suitable for wet/damp locations if applicable
+- Protected from contact and damage
+
+================================================================================
+10. TEMPORARY WIRING
+================================================================================
+
+10.1 General Requirements
+
+Temporary wiring permitted during:
+- Construction
+- Remodeling
+- Emergencies
+- Testing
+
+10.2 Installation Requirements
+
+- All connections made in junction boxes
+- Exposed conductors protected from damage
+- Receptacles attached to box or structure
+- Panel boards secured and labeled
+- Adequate capacity for connected loads
+
+10.3 Inspection
+
+Temporary wiring inspected:
+- Before initial use
+- Weekly during use
+- After any modifications
+
+================================================================================
+11. UNDERGROUND UTILITIES
+================================================================================
+
+11.1 Before Excavation
+
+ALWAYS call 811 (utility locating service) minimum 48 hours before digging.
+
+11.2 Locating Utilities
+
+After locates marked:
+- Identify all marked utilities
+- Hand dig within 0.6 m (2 feet) of marks
+- Assume unmarked utilities may exist
+
+11.3 If Utility Struck
+
+Electrical:
+1. Move everyone away 10 meters minimum
+2. Call 911 and utility company
+3. Do not attempt to move or touch damaged line
+4. Assume energized until verified de-energized
+
+================================================================================
+12. ELECTRICAL PPE
+================================================================================
+
+12.1 Requirements by Task
+
+General construction: Leather boots with EH rating
+Near exposed electrical: Rubber insulating gloves with leather protectors
+Arc flash hazard: Arc-rated clothing, face shield
+
+12.2 Rubber Insulating Gloves
+
+Class   | Max Use Voltage | Test Voltage
+--------|-----------------|-------------
+00      | 500 V          | 2,500 V
+0       | 1,000 V        | 5,000 V
+1       | 7,500 V        | 10,000 V
+2       | 17,000 V       | 20,000 V
+3       | 26,500 V       | 30,000 V
+4       | 36,000 V       | 40,000 V
+
+Requirements:
+- Inspect before each use (air test, visual)
+- Use leather protectors over rubber gloves
+- Test every 6 months per ASTM D120
+
+================================================================================
+13. TRAINING
+================================================================================
+
+13.1 All Employees
+
+- Electrical hazard awareness
+- GFCI use and testing
+- Inspection of cords and equipment
+- Emergency procedures
+
+13.2 Qualified Persons
+
+Additional training:
+- LOTO procedures
+- Safe approach distances
+- PPE selection and use
+- CPR/First Aid
+
+================================================================================
+14. EMERGENCY RESPONSE
+================================================================================
+
+14.1 Electrical Shock
+
+1. DO NOT touch victim if still in contact with source
+2. De-energize source if possible (switch, GFCI, breaker)
+3. If cannot de-energize, use non-conductive object to separate
+4. Call 911
+5. Begin CPR if not breathing
+6. Treat for shock (lay down, elevate legs, keep warm)
+
+14.2 Arc Flash/Burn
+
+1. De-energize source
+2. Call 911
+3. Cool burns with cool (not cold) water
+4. Cover burns with clean, dry dressing
+5. Treat for shock
+6. Do not remove clothing stuck to burns
+
+================================================================================
+Document approved by:
+John Martinez, Corporate Safety Director
+Mike Thompson, Electrical Safety Specialist
+
+Last reviewed: November 1, 2024
+Next review: May 1, 2025
+================================================================================
