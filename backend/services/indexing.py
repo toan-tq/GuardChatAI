@@ -11,7 +11,8 @@ from datetime import datetime
 
 from backend.config import (
     PDF_FOLDER, TEXT_FOLDER, IMAGE_FOLDER,
-    CHUNK_SIZE, CHUNK_OVERLAP, MIN_CHUNK_SIZE, SPLIT_SENTENCES
+    CHUNK_SIZE, CHUNK_OVERLAP, MIN_CHUNK_SIZE, SPLIT_SENTENCES,
+    PDF_VISION_PROMPT
 )
 from backend.services.embedding import get_embedding_service
 from backend.services.vectordb import get_vectordb_service
@@ -34,21 +35,48 @@ class IndexingService:
                 sha256_hash.update(byte_block)
         return sha256_hash.hexdigest()
 
-    def read_pdf(self, pdf_path: str) -> Tuple[str, dict, list]:
-        """Read and extract text from a PDF file with metadata."""
+    async def read_pdf(self, pdf_path: str) -> Tuple[str, dict, list]:
+        """Read and extract text from a PDF file with metadata.
+
+        For pages containing images, uses vision model to extract
+        visual content (formulas, diagrams, charts, etc.).
+        """
         try:
             import pypdf
 
             with open(pdf_path, 'rb') as file:
                 pdf_reader = pypdf.PdfReader(file)
 
+                # Detect which pages have images
+                pages_with_images = []
+                for i, page in enumerate(pdf_reader.pages):
+                    if page.images:
+                        pages_with_images.append(i)
+
+                # If any pages have images, unload text LLM once before processing
+                if pages_with_images:
+                    print(f"    [IMG] Found images on {len(pages_with_images)} page(s): {[p+1 for p in pages_with_images]}")
+                    await self.vision_service.unload_text_llm()
+
                 text = ""
                 page_char_positions = [0]
 
-                for page in pdf_reader.pages:
-                    page_text = page.extract_text() + "\n"
+                for i, page in enumerate(pdf_reader.pages):
+                    page_text = page.extract_text() or ""
+
+                    # If page has images, use vision model to extract visual content
+                    if i in pages_with_images:
+                        vision_text = await self._extract_page_vision(pdf_path, i, page_text)
+                        if vision_text:
+                            page_text = page_text + "\n\n[Visual content from page]\n" + vision_text
+
+                    page_text += "\n"
                     text += page_text
                     page_char_positions.append(len(text))
+
+                # Unload vision model after processing all pages
+                if pages_with_images:
+                    self.vision_service.unload_vision_model()
 
                 metadata = {
                     "total_pages": len(pdf_reader.pages),
@@ -71,7 +99,60 @@ class IndexingService:
                 return text, metadata, page_char_positions
 
         except ImportError:
-            raise ImportError("Please install pypdf: pip install pypdf")
+            raise ImportError("Please install pypdf and pdf2image: pip install pypdf pdf2image")
+
+    async def _extract_page_vision(self, pdf_path: str, page_index: int, page_text: str) -> str:
+        """Render a PDF page as image and extract visual content via vision model."""
+        import tempfile
+        try:
+            from pdf2image import convert_from_path
+
+            page_num = page_index + 1
+            print(f"    [VISION] Extracting page {page_num}...")
+
+            # Render single page to image
+            images = convert_from_path(
+                pdf_path,
+                first_page=page_num,
+                last_page=page_num,
+                dpi=200
+            )
+
+            if not images:
+                return ""
+
+            # Save to temp file
+            with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as tmp:
+                images[0].save(tmp, format="PNG")
+                tmp_path = tmp.name
+
+            try:
+                # Build prompt with already-extracted text
+                prompt = PDF_VISION_PROMPT.format(page_text=page_text.strip() or "(no text extracted)")
+
+                # Keep vision model alive for subsequent pages
+                result = self.vision_service.analyze_image(
+                    tmp_path,
+                    custom_prompt=prompt,
+                    keep_alive="5m",
+                    block_chat=False
+                )
+
+                if result['success']:
+                    print(f"    OK: Page {page_num}: extracted {len(result['description'])} chars of visual content")
+                    return result['description']
+                else:
+                    print(f"    [WARN] Page {page_num} vision failed: {result.get('error')}")
+                    return ""
+            finally:
+                os.unlink(tmp_path)
+
+        except ImportError:
+            print("    [WARN] pdf2image not installed, skipping vision extraction")
+            return ""
+        except Exception as e:
+            print(f"    [WARN] Vision extraction failed for page {page_index + 1}: {e}")
+            return ""
 
     def read_text_file(self, text_path: str) -> Tuple[str, dict, list]:
         """Read text file with metadata."""
@@ -134,18 +215,18 @@ class IndexingService:
 
         return chunks
 
-    def process_pdf(self, pdf_path: str) -> int:
+    async def process_pdf(self, pdf_path: str) -> int:
         """Process a single PDF file."""
         file_hash = self.get_file_hash(pdf_path)
         file_name = os.path.basename(pdf_path)
 
         if self.vectordb_service.document_exists(file_hash):
-            print(f"  ✓ Skip {file_name} - already indexed")
+            print(f"  OK: Skip {file_name} - already indexed")
             return 0
 
-        print(f"  📄 Indexing {file_name}...")
+        print(f"  [PDF] Indexing {file_name}...")
 
-        text, pdf_metadata, page_char_positions = self.read_pdf(pdf_path)
+        text, pdf_metadata, page_char_positions = await self.read_pdf(pdf_path)
         chunks = self.create_chunks(text, page_char_positions)
 
         # Batch generate embeddings (10-50x faster than sequential)
@@ -177,7 +258,7 @@ class IndexingService:
             metadatas.append(metadata)
 
         self.vectordb_service.add_documents(ids, embeddings, documents, metadatas)
-        print(f"    ✓ {len(chunks)} chunks from {pdf_metadata['total_pages']} pages")
+        print(f"    OK: {len(chunks)} chunks from {pdf_metadata['total_pages']} pages")
         return len(chunks)
 
     def process_text(self, text_path: str) -> int:
@@ -186,10 +267,10 @@ class IndexingService:
         file_name = os.path.basename(text_path)
 
         if self.vectordb_service.document_exists(file_hash):
-            print(f"  ✓ Skip {file_name} - already indexed")
+            print(f"  OK: Skip {file_name} - already indexed")
             return 0
 
-        print(f"  📝 Indexing {file_name}...")
+        print(f"  [TXT] Indexing {file_name}...")
 
         text, text_metadata, line_char_positions = self.read_text_file(text_path)
         chunks = self.create_chunks(text, line_char_positions)
@@ -223,7 +304,7 @@ class IndexingService:
             metadatas.append(metadata)
 
         self.vectordb_service.add_documents(ids, embeddings, documents, metadatas)
-        print(f"    ✓ {len(chunks)} chunks from {text_metadata['total_lines']} lines")
+        print(f"    OK: {len(chunks)} chunks from {text_metadata['total_lines']} lines")
         return len(chunks)
 
     async def generate_vision_text_from_image(self, image_path: str, vision_prompt: str = None) -> str:
@@ -249,10 +330,10 @@ class IndexingService:
 
         # Check if text file already exists (skip re-analysis)
         if text_path.exists():
-            print(f"  ✓ Skip {file_name} - text file already exists: {text_filename}")
+            print(f"  OK: Skip {file_name} - text file already exists: {text_filename}")
             return str(text_path)
 
-        print(f"  🖼️  Analyzing {file_name} with vision model...")
+        print(f"  [IMG] Analyzing {file_name} with vision model...")
         if vision_prompt:
             print(f"    Using custom prompt: {vision_prompt[:80]}...")
 
@@ -273,11 +354,11 @@ class IndexingService:
             )
 
             if not result['success']:
-                print(f"    ❌ Vision analysis failed: {result['error']}")
+                print(f"    [ERROR] Vision analysis failed: {result['error']}")
                 return None
 
             description = result['description']
-            print(f"    ✓ Extracted {len(description)} characters of description")
+            print(f"    OK: Extracted {len(description)} characters of description")
             print(f"\n{'='*70}")
             print(f"TEXT DESCRIPTION FROM VISION MODEL:")
             print(f"{'='*70}")
@@ -295,7 +376,7 @@ class IndexingService:
                 f.write(f"# Prompt: {result.get('prompt_used', 'default')[:100]}...\n")
                 f.write(f"\n{description}\n")
 
-            print(f"    ✓ Text saved to: texts/{text_filename}")
+            print(f"    OK: Text saved to: texts/{text_filename}")
             return str(text_path)
 
         finally:
@@ -323,7 +404,7 @@ class IndexingService:
         ext = file_path.suffix.lower()
 
         if ext == '.pdf':
-            return self.process_pdf(str(file_path))
+            return await self.process_pdf(str(file_path))
         elif ext == '.txt':
             return self.process_text(str(file_path))
         elif ext in ['.jpg', '.jpeg', '.png', '.gif', '.bmp', '.webp']:
@@ -360,12 +441,12 @@ class IndexingService:
 
         # Force reindex: clear database
         if force:
-            print("\n🔄 Force reindex: Clearing ChromaDB...")
+            print("\n[RESET] Force reindex: Clearing ChromaDB...")
             # Get all document IDs and delete them
             all_docs = self.vectordb_service.collection.get()
             if all_docs['ids']:
                 self.vectordb_service.collection.delete(ids=all_docs['ids'])
-            print("   ✓ Database cleared")
+            print("   OK: Database cleared")
 
         # STEP 1: Generate vision texts from images (SMART BATCH PROCESSING)
         print("\n" + "="*70)
@@ -381,7 +462,7 @@ class IndexingService:
                 image_files.extend(image_folder.glob(ext.upper()))
 
             if image_files:
-                print(f"🖼️  Found {len(image_files)} image files")
+                print(f"[IMG] Found {len(image_files)} image files")
 
                 # SMART: Filter images that need processing (no text file yet)
                 images_to_process = []
@@ -391,10 +472,10 @@ class IndexingService:
                     if not text_path.exists():
                         images_to_process.append(image_path)
                     else:
-                        print(f"  ✓ Skip {image_path.name} - text file exists")
+                        print(f"  OK: Skip {image_path.name} - text file exists")
 
                 if images_to_process:
-                    print(f"\n🤖 Processing {len(images_to_process)} images with vision model...")
+                    print(f"\n[AI] Processing {len(images_to_process)} images with vision model...")
                     print("   (This will take 30-180s per image)")
 
                     # SMART: Unload text LLM before batch processing
@@ -431,19 +512,19 @@ class IndexingService:
                                     f.write(f"# Prompt: {result.get('prompt_used', 'default')[:100]}...\n")
                                     f.write(f"\n{result['description']}\n")
 
-                                print(f"   ✓ Text saved: {text_filename}")
+                                print(f"   OK: Text saved: {text_filename}")
                                 stats["vision_texts_generated"] += 1
                             else:
-                                print(f"   ❌ Failed: {result.get('error')}")
+                                print(f"   [ERROR] Failed: {result.get('error')}")
 
                         except Exception as e:
-                            print(f"   ❌ Error: {e}")
+                            print(f"   [ERROR] Error: {e}")
 
                     # Unblock chat after batch complete
                     state_manager.end_image_analysis()
-                    print(f"\n   ✅ Batch complete: {stats['vision_texts_generated']} text files generated")
+                    print(f"\n   [OK] Batch complete: {stats['vision_texts_generated']} text files generated")
                 else:
-                    print("   ✓ All images already have text files")
+                    print("   OK: All images already have text files")
             else:
                 print("  No image files found")
         else:
@@ -457,17 +538,17 @@ class IndexingService:
         if pdf_folder.exists():
             pdf_files = list(pdf_folder.glob("*.pdf"))
             if pdf_files:
-                print(f"📚 Found {len(pdf_files)} PDF files")
+                print(f"[FOUND] Found {len(pdf_files)} PDF files")
                 for pdf_path in sorted(pdf_files):
                     try:
-                        chunks = self.process_pdf(str(pdf_path))
+                        chunks = await self.process_pdf(str(pdf_path))
                         if chunks > 0:
                             stats["pdf_files"] += 1
                             stats["pdf_chunks"] += chunks
                         else:
                             stats["skipped"] += 1
                     except Exception as e:
-                        print(f"  ❌ Error {pdf_path.name}: {e}")
+                        print(f"  [ERROR] Error {pdf_path.name}: {e}")
             else:
                 print("  No PDF files found")
         else:
@@ -481,7 +562,7 @@ class IndexingService:
         if text_folder.exists():
             text_files = list(text_folder.glob("*.txt"))
             if text_files:
-                print(f"📚 Found {len(text_files)} text files")
+                print(f"[FOUND] Found {len(text_files)} text files")
                 for text_path in sorted(text_files):
                     try:
                         chunks = self.process_text(str(text_path))
@@ -491,7 +572,7 @@ class IndexingService:
                         else:
                             stats["skipped"] += 1
                     except Exception as e:
-                        print(f"  ❌ Error {text_path.name}: {e}")
+                        print(f"  [ERROR] Error {text_path.name}: {e}")
             else:
                 print("  No text files found")
         else:
@@ -519,25 +600,25 @@ class IndexingService:
         total_files = len(pdf_files) + len(text_files) + len(image_files)
 
         if total_files == 0:
-            print("📭 No documents found in pdfs/, texts/, or images/ folders")
+            print("[EMPTY] No documents found in pdfs/, texts/, or images/ folders")
             return {"status": "no_documents", "total_chunks": current_count}
 
         if current_count > 0:
-            print(f"📦 ChromaDB has {current_count} chunks indexed")
+            print(f"[DB] ChromaDB has {current_count} chunks indexed")
 
         # Index new documents
         stats = await self.index_all_documents()
 
         new_chunks = stats["pdf_chunks"] + stats["text_chunks"]
         if new_chunks > 0 or stats.get("vision_texts_generated", 0) > 0:
-            print(f"\n✅ Indexing complete")
+            print(f"\n[OK] Indexing complete")
             if stats.get("vision_texts_generated", 0) > 0:
                 print(f"   Vision texts generated: {stats['vision_texts_generated']} files")
             print(f"   PDFs: {stats['pdf_files']} files, {stats['pdf_chunks']} chunks")
             print(f"   Texts: {stats['text_files']} files, {stats['text_chunks']} chunks")
             print(f"   Total chunks: {new_chunks}")
         else:
-            print("✅ All documents already indexed")
+            print("[OK] All documents already indexed")
 
         return {
             "status": "ok",

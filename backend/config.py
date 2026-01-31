@@ -79,6 +79,20 @@ VISION_KEEP_ALIVE = 0  # Unload immediately after analysis (saves RAM for text L
 # Default vision prompt (used when user doesn't provide custom prompt)
 DEFAULT_VISION_PROMPT = "Describe this image in detail, focusing on safety equipment, work activities, hazards, and any visible text or warnings."
 
+# PDF vision prompt (used for pages containing images)
+PDF_VISION_PROMPT = """Extract ALL visible information from the images and figures on this page into searchable plain text. Follow these rules:
+1. Formulas & equations: Write precisely using Unicode symbols (e.g., a² + b² = c², H₂O, E = mc², ΔG = ΔH - TΔS, F = ma)
+2. Chemical structures/reactions: Write as standard notation (e.g., 2H₂ + O₂ → 2H₂O)
+3. Diagrams & flowcharts: Describe all relationships, labels, and connections
+4. Charts, graphs & tables: Extract all data points, axes labels, and values
+5. Code snippets: Reproduce exactly as written
+6. Any other text inside images: Reproduce exactly
+
+Output ONLY the extracted content. Do not add commentary or explanations.
+
+Already extracted text from this page (do NOT repeat):
+{page_text}"""
+
 # ============================================================================
 # SEARCH & RAG CONFIGURATION
 # ============================================================================
